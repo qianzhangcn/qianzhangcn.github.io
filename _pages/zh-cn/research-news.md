@@ -59,44 +59,48 @@ news_items:
 
 <style>
   :root {
-    --rn-font:
+    /* 英文和数字优先使用 Times New Roman，中文优先使用宋体。 */
+    --research-news-font:
       "Times New Roman", Times, "Liberation Serif",
-      "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
-    --rn-ink: #111;
-    --rn-muted: #655f65;
+      "SimSun", "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+
+    --research-news-ink: #101010;
+    --research-news-muted: #575257;
   }
 
   html[data-theme="dark"] {
-    --rn-ink: #f4f2f4;
-    --rn-muted: #bdb7bd;
+    --research-news-ink: #f4f2f4;
+    --research-news-muted: #c5bfc5;
   }
 
   /* 页面主标题 */
   body:has(#research-news) .post-header .post-title {
-    color: var(--rn-ink);
-    font-family: var(--rn-font);
-    font-size: clamp(1.8rem, 3vw, 2.1rem);
+    color: var(--research-news-ink);
+    font-family: var(--research-news-font);
+    font-size: clamp(2rem, 3vw, 2.35rem);
     font-weight: 700;
     line-height: 1.35;
     letter-spacing: normal;
   }
 
   .research-news {
-    --rn-bg: var(--global-bg-color, #fff);
-    --rn-line: var(--global-divider-color, #e6e2e6);
-    --rn-accent: var(--global-theme-color, #ad188b);
-    --rn-hover: var(--rn-bg);
+    --news-bg: var(--global-bg-color, #fff);
+    --news-line: var(--global-divider-color, #e5e2e5);
+    --news-accent: var(--global-theme-color, #b02096);
+    --news-hover: var(--news-bg);
 
-    container: research-news / inline-size;
-    margin: 2rem 0 3.5rem;
-    color: var(--rn-ink);
-    font: 400 1rem/1.65 var(--rn-font);
+    /* 列表中的论文和项目题目字号 */
+    --news-title-size: 1.375rem;
+
+    margin: 1.8rem 0 3.5rem;
+    color: var(--research-news-ink);
+    font: 400 1rem/1.65 var(--research-news-font);
     text-align: left;
   }
 
   @supports (color: color-mix(in srgb, black, white)) {
     .research-news {
-      --rn-hover: color-mix(in srgb, var(--rn-accent) 3%, var(--rn-bg));
+      --news-hover: color-mix(in srgb, var(--news-accent) 3%, var(--news-bg));
     }
   }
 
@@ -106,14 +110,14 @@ news_items:
     box-sizing: border-box;
   }
 
-  /* 月份之间留出空间，月份内部用细线分隔消息。 */
+  /* 月份标题 */
   .research-news .news-month {
     display: flex;
     align-items: center;
     gap: 0.85rem;
-    margin: 2.6rem 0 0.3rem;
-    color: var(--rn-ink);
-    font: 700 1.2rem/1.45 var(--rn-font);
+    margin: 2.4rem 0 0.45rem;
+    color: var(--research-news-ink);
+    font: 700 1.23rem/1.45 var(--research-news-font);
   }
 
   .research-news .news-month:first-child {
@@ -122,36 +126,34 @@ news_items:
 
   .news-month::before {
     content: "";
-    width: 3px;
+    flex: 0 0 3px;
     height: 1em;
     border-radius: 2px;
-    background: var(--rn-accent);
+    background: var(--news-accent);
   }
 
   .news-month::after {
     content: "";
     flex: 1;
     height: 1px;
-    background: var(--rn-line);
+    background: var(--news-line);
   }
 
-  /* 窄屏：日期在左，题目和结果上下排列。 */
+  /* 左侧日期、中间成果、右侧展开按钮 */
   .research-news .news-row {
     appearance: none;
     display: grid;
-    grid-template-columns: 2.8rem minmax(0, 1fr) 1.45rem;
-    grid-template-areas:
-      "date title  more"
-      "date result more";
+    grid-template-columns: 3.5rem minmax(0, 1fr) 1.55rem;
     align-items: center;
-    gap: 0.6rem 0.85rem;
+    column-gap: 1.2rem;
     width: 100%;
     margin: 0;
-    padding: 1.2rem 0.3rem;
+    padding: 1.3rem 0.65rem;
     border: 0;
-    border-bottom: 1px solid var(--rn-line);
-    background: var(--rn-bg);
-    color: var(--rn-ink);
+    border-bottom: 1px solid var(--news-line);
+    border-radius: 0;
+    background: var(--news-bg);
+    color: var(--research-news-ink);
     font: inherit;
     text-align: left;
     cursor: pointer;
@@ -159,67 +161,65 @@ news_items:
                 box-shadow 170ms ease;
   }
 
-  /* 左侧日期：紫色日号，下方小字“日”。 */
+  /* 日期沿用截图里的形式：紫色日号在上，“日”在下。 */
   .news-date {
-    grid-area: date;
     display: grid;
     justify-items: center;
     align-content: center;
     gap: 0.22rem;
-    padding: 0.15rem 0.55rem 0.15rem 0;
-    border-right: 1px solid var(--rn-line);
+    padding: 0.15rem 0.65rem 0.15rem 0;
+    border-right: 1px solid var(--news-line);
+    text-align: center;
     white-space: nowrap;
   }
 
   .news-day {
-    color: var(--rn-accent);
+    color: var(--news-accent);
     font: 400 1.55rem/1 "Times New Roman", Times, serif;
     font-variant-numeric: lining-nums tabular-nums;
   }
 
   .news-day-unit {
-    color: var(--rn-muted);
-    font: 400 0.78rem/1.2 var(--rn-font);
+    color: var(--research-news-muted);
+    font: 400 0.8rem/1.2 var(--research-news-font);
   }
 
-  /* 成果题目保持黑色粗体，长标题自然换行。 */
-  .research-news .news-title {
-    grid-area: title;
-    display: block;
-    min-width: 0;
-    margin: 0;
-    color: var(--rn-ink);
-    font: 700 1.1rem/1.55 var(--rn-font);
-    letter-spacing: normal;
-    overflow-wrap: break-word;
-    text-wrap: pretty;
-  }
-
-  /* 结果分为两层：细一些的状态说明，以及具体期刊、项目或称号。 */
-  .news-result {
-    grid-area: result;
+  /* 第一行放题目，下一行放完整的成果结果。 */
+  .news-copy {
     display: grid;
-    align-content: center;
-    gap: 0.18rem;
     min-width: 0;
+    gap: 0.48rem;
   }
 
-  .research-news .result-label {
-    color: var(--rn-muted);
-    font: 400 0.89rem/1.45 var(--rn-font);
-  }
-
-  .research-news .result-value {
-    color: var(--rn-ink);
-    font: 400 1rem/1.45 var(--rn-font);
+  .research-news .news-title {
+    display: block;
+    margin: 0;
+    color: var(--research-news-ink);
+    font: 700 var(--news-title-size)/1.42 var(--research-news-font);
+    letter-spacing: normal;
+    text-align: left;
     overflow-wrap: break-word;
   }
 
-  .research-news .result-value strong,
-  .research-news .result-label strong,
-  .research-news .news-panel strong {
-    color: var(--rn-ink);
+  /* “论文录用”和期刊名称使用同一行内排版。 */
+  .research-news .news-result {
+    display: block;
+    margin: 0;
+    color: var(--research-news-muted);
+    font: 400 1.04rem/1.6 var(--research-news-font);
+    text-align: left;
+    overflow-wrap: break-word;
+  }
+
+  .research-news .news-result-label,
+  .research-news .news-key {
+    display: inline;
+  }
+
+  .research-news .news-key {
+    color: var(--research-news-ink);
     font-family: inherit;
+    font-size: inherit;
     font-weight: 700;
   }
 
@@ -228,38 +228,16 @@ news_items:
   }
 
   .news-plus {
-    grid-area: more;
     justify-self: end;
     display: grid;
     place-items: center;
-    width: 1.45rem;
-    height: 1.45rem;
-    border: 1px solid var(--rn-line);
+    width: 1.5rem;
+    height: 1.5rem;
+    border: 1px solid var(--news-line);
     border-radius: 50%;
-    color: var(--rn-accent);
-    font: 400 1rem/1 "Times New Roman", Times, serif;
-    transition: border-color 170ms ease;
-  }
-
-  /* 正文区域足够宽时，题目和结果直接并排。 */
-  @container research-news (min-width: 48rem) {
-    .research-news .news-row {
-      grid-template-columns:
-        3.25rem minmax(0, 1.85fr) minmax(0, 1fr) 1.55rem;
-      grid-template-areas: "date title result more";
-      column-gap: 1.6rem;
-      min-height: 6.2rem;
-      padding: 1.3rem 0.7rem;
-    }
-
-    .research-news .news-title {
-      font-size: 1.14rem;
-      line-height: 1.56;
-    }
-
-    .news-result {
-      gap: 0.28rem;
-    }
+    color: var(--news-accent);
+    font: 400 1.05rem/1 "Times New Roman", Times, serif;
+    transition: border-color 170ms ease, transform 170ms ease;
   }
 
   @media (hover: hover) {
@@ -267,13 +245,14 @@ news_items:
       position: relative;
       z-index: 1;
       transform: translateY(-2px);
-      background: var(--rn-hover);
       border-radius: 6px;
-      box-shadow: 0 3px 10px rgba(45, 28, 42, 0.06);
+      background: var(--news-hover);
+      box-shadow: 0 3px 10px rgba(45, 28, 42, 0.07);
     }
 
     .news-row:hover .news-plus {
-      border-color: var(--rn-accent);
+      border-color: var(--news-accent);
+      transform: scale(1.08);
     }
   }
 
@@ -282,7 +261,7 @@ news_items:
   }
 
   .research-news :focus-visible {
-    outline: 2px solid var(--rn-accent);
+    outline: 2px solid var(--news-accent);
     outline-offset: 2px;
   }
 
@@ -290,7 +269,7 @@ news_items:
   .research-news .news-dialog {
     position: fixed;
     inset: 0;
-    width: min(40rem, calc(100% - 2rem));
+    width: min(42rem, calc(100% - 2rem));
     height: fit-content;
     max-height: 85vh;
     max-height: 85dvh;
@@ -298,13 +277,13 @@ news_items:
     padding: 0;
     overflow-y: auto;
     overscroll-behavior: contain;
-    border: 1px solid var(--rn-line);
+    border: 1px solid var(--news-line);
     border-radius: 12px;
-    background: var(--rn-bg);
-    color: var(--rn-ink);
-    font: 400 1rem/1.85 var(--rn-font);
+    background: var(--news-bg);
+    color: var(--research-news-ink);
+    font: 400 1.06rem/1.85 var(--research-news-font);
     text-align: left;
-    box-shadow: 0 16px 56px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 16px 56px rgba(0, 0, 0, 0.22);
   }
 
   .news-dialog::backdrop {
@@ -312,10 +291,10 @@ news_items:
   }
 
   .news-dialog[open] {
-    animation: rn-open 200ms ease-out;
+    animation: research-news-open 200ms ease-out;
   }
 
-  @keyframes rn-open {
+  @keyframes research-news-open {
     from { opacity: 0; transform: translateY(12px); }
     to   { opacity: 1; transform: translateY(0); }
   }
@@ -329,9 +308,9 @@ news_items:
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    margin-bottom: 1.1rem;
-    color: var(--rn-muted);
-    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    color: var(--research-news-muted);
+    font-size: 0.96rem;
   }
 
   .news-panel-top form {
@@ -339,33 +318,33 @@ news_items:
   }
 
   .news-close {
-    padding: 0.2rem 0.75rem;
-    border: 1px solid var(--rn-line);
+    padding: 0.2rem 0.8rem;
+    border: 1px solid var(--news-line);
     border-radius: 5px;
     background: transparent;
-    color: var(--rn-ink);
+    color: var(--research-news-ink);
     font: inherit;
     cursor: pointer;
   }
 
   .news-close:hover {
-    border-color: var(--rn-accent);
-    color: var(--rn-accent);
+    border-color: var(--news-accent);
+    color: var(--news-accent);
   }
 
   .research-news .news-panel-title {
-    margin: 0 0 0.8rem;
-    color: var(--rn-ink);
-    font: 700 clamp(1.24rem, 3vw, 1.48rem)/1.48 var(--rn-font);
+    margin: 0 0 0.75rem;
+    color: var(--research-news-ink);
+    font: 700 clamp(1.4rem, 3vw, 1.65rem)/1.42 var(--research-news-font);
+    letter-spacing: normal;
     text-align: left;
     overflow-wrap: break-word;
   }
 
-  .research-news .news-panel-result {
-    margin: 0 0 1.1rem;
+  .news-panel .news-result {
+    margin-bottom: 1.1rem;
     padding-bottom: 1rem;
-    border-bottom: 1px solid var(--rn-line);
-    text-align: left;
+    border-bottom: 1px solid var(--news-line);
   }
 
   .research-news .news-panel-text {
@@ -382,16 +361,51 @@ news_items:
   }
 
   .news-links a {
-    color: var(--rn-accent);
+    color: var(--news-accent);
     text-decoration: underline;
     text-underline-offset: 0.2em;
+  }
+
+  /* 手机端缩窄日期栏，给题目和期刊名留出空间。 */
+  @media (max-width: 600px) {
+    .research-news {
+      --news-title-size: 1.22rem;
+    }
+
+    .research-news .news-row {
+      grid-template-columns: 2.55rem minmax(0, 1fr) 1.35rem;
+      column-gap: 0.65rem;
+      padding: 1.05rem 0.2rem;
+    }
+
+    .news-date {
+      padding-right: 0.4rem;
+    }
+
+    .news-day {
+      font-size: 1.35rem;
+    }
+
+    .news-copy {
+      gap: 0.35rem;
+    }
+
+    .research-news .news-result {
+      font-size: 1rem;
+    }
+
+    .news-plus {
+      width: 1.35rem;
+      height: 1.35rem;
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {
     .research-news .news-row,
     .research-news .news-row:hover,
     .research-news .news-row:active,
-    .news-plus,
+    .news-row .news-plus,
+    .news-row:hover .news-plus,
     .news-dialog[open] {
       transition: none;
       animation: none;
@@ -420,6 +434,20 @@ news_items:
       {% assign dialog_id = "research-news-detail-" | append: item_number %}
       {% assign full_date = item.date | date: "%Y年%-m月%-d日" %}
 
+      {% comment %}
+        状态与名称使用相邻的行内标签。列表和弹窗共用相同的结果文字。
+      {% endcomment %}
+      {% capture outcome %}
+        {% case item.type %}
+          {% when "project" %}
+            <span class="news-result-label">项目获批：</span><strong class="news-key">{{ item.venue | escape }}</strong>
+          {% when "esi" %}
+            <strong class="news-key news-count">第 {{ item.times }} 次</strong>入选“<strong class="news-key">{{ item.venue | escape }}</strong>”
+          {% else %}
+            <span class="news-result-label">论文录用：</span><strong class="news-key" lang="en">{{ item.venue | escape }}</strong>
+        {% endcase %}
+      {% endcapture %}
+
       <button class="news-row"
               type="button"
               aria-haspopup="dialog"
@@ -432,31 +460,13 @@ news_items:
           <span class="news-day-unit">日</span>
         </time>
 
-        <strong class="news-title"
-                {% unless item.type == "project" %}lang="en"{% endunless %}>
-          {{ item.title | escape }}
-        </strong>
+        <span class="news-copy">
+          <strong class="news-title"
+                  {% unless item.type == "project" %}lang="en"{% endunless %}>
+            {{ item.title | escape }}
+          </strong>
 
-        <span class="news-result">
-          {% case item.type %}
-            {% when "project" %}
-              <span class="result-label">项目获批</span>
-              <span class="result-value">
-                <strong>{{ item.venue | escape }}</strong>
-              </span>
-
-            {% when "esi" %}
-              <span class="result-label">
-                <strong class="news-count">第 {{ item.times }} 次</strong>入选
-              </span>
-              <span class="result-value">{{ item.venue | escape }}</span>
-
-            {% else %}
-              <span class="result-label">论文录用</span>
-              <span class="result-value" lang="en">
-                <strong>{{ item.venue | escape }}</strong>
-              </span>
-          {% endcase %}
+          <span class="news-result">{{ outcome | strip }}</span>
         </span>
 
         <span class="news-plus" aria-hidden="true">+</span>
@@ -480,20 +490,11 @@ news_items:
             {{ item.title | escape }}
           </h3>
 
-          <p class="news-panel-result">
-            {% case item.type %}
-              {% when "project" %}
-                获批“<strong>{{ item.venue | escape }}</strong>”。
-              {% when "esi" %}
-                <strong class="news-count">第 {{ item.times }} 次</strong>入选“{{ item.venue | escape }}”。
-              {% else %}
-                获 <strong lang="en">{{ item.venue | escape }}</strong> 录用。
-            {% endcase %}
-          </p>
+          <p class="news-result">{{ outcome | strip }}</p>
 
           {% if item.journal %}
             <p class="news-panel-text">
-              发表期刊：<strong lang="en">{{ item.journal | escape }}</strong>
+              发表期刊：<strong class="news-key" lang="en">{{ item.journal | escape }}</strong>
             </p>
           {% endif %}
 
