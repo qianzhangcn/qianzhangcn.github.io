@@ -1,4 +1,4 @@
----
+<img width="1254" height="1254" alt="彩纸飞舞的庆祝礼炮" src="https://github.com/user-attachments/assets/6daa5017-1cd4-4226-8d3d-6d5217c3ec41" />---
 page_id: about
 layout: about
 title: "个人主页"
@@ -565,16 +565,17 @@ html[data-theme="dark"] .profile-page {
 <p class="profile-welcome">
   欢迎访问我的个人主页！
   （<a href="https://scholar.google.com/citations?user=hs8KAR4AAAAJ&hl=zh-CN">谷歌学术主页</a>）
+  <a href="../research-news/"
+     style="display: inline-block; margin-left: 1rem; padding: 0.3rem 0.8rem;
+            border: 1px solid currentColor; border-radius: 6px;
+            color: var(--global-theme-color, #b509ac); font-size: 1rem;
+            font-weight: 500; line-height: 1.4; vertical-align: middle;
+            text-decoration: none;">
+    最新消息（News）🎉
+  </a>
 </p>
 
-<a href="../research-news/"
-   style="display: inline-block; margin-left: 1rem; padding: 0.3rem 0.8rem;
-          border: 1px solid currentColor; border-radius: 6px;
-          color: var(--global-theme-color, #b509ac); font-size: 1rem;
-          font-weight: 500; line-height: 1.4; vertical-align: middle;
-          text-decoration: none;">
-  最新消息
-</a>
+
 
 <!-- 基本信息 -->
 
