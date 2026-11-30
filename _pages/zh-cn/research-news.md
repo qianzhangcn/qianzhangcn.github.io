@@ -1,11 +1,12 @@
 ---
 layout: page
 page_id: research_news
-title: 最新消息（News）🎉
+title: "最新消息（News）🎉"
 permalink: /research-news/
 nav: false
 
-# paper = 论文录用，project = 项目获批，esi = ESI 高被引论文
+# 以后添加消息，只需在 news_items 中复制对应类型的一条记录。
+# paper：论文录用；project：项目获批；esi：ESI 高被引论文。
 news_items:
   - date: "2026-11-20"
     type: paper
@@ -58,26 +59,36 @@ news_items:
 ---
 
 <style>
+  :root {
+    --research-news-font:
+      "Times New Roman", Times, "Liberation Serif",
+      "Songti SC", "SimSun", "STSong", "Noto Serif CJK SC", serif;
+  }
+
+  /* 页面主标题由 Jekyll 的 page 布局生成。 */
+  body:has(#research-news) .post-header .post-title {
+    font-family: var(--research-news-font);
+    font-weight: 400;
+    letter-spacing: normal;
+  }
+
   .research-news {
-    --news-accent: var(--global-theme-color, #a32187);
-    --news-bg: var(--global-bg-color, #ffffff);
-    --news-text: var(--global-text-color, #29262d);
-    --news-secondary: var(--global-text-color, #49444c);
-    --news-line: var(--global-divider-color, #e5e1e7);
+    --news-text: var(--global-text-color, #282428);
+    --news-bg: var(--global-bg-color, #fff);
+    --news-line: var(--global-divider-color, #e4dfe4);
+    --news-accent: var(--global-theme-color, #b02096);
+    --news-muted: var(--news-text);
     --news-hover: var(--news-bg);
-    --news-font: -apple-system, BlinkMacSystemFont, "Segoe UI",
-                 "PingFang SC", "Microsoft YaHei", sans-serif;
 
     margin: 1.6rem 0 3.5rem;
     color: var(--news-text);
-    font-family: var(--news-font);
-    font-weight: 400;
+    font: 400 1rem/1.65 var(--research-news-font);
     text-align: left;
   }
 
   @supports (color: color-mix(in srgb, black, white)) {
     .research-news {
-      --news-secondary: color-mix(in srgb, var(--news-text) 75%, var(--news-bg));
+      --news-muted: color-mix(in srgb, var(--news-text) 72%, var(--news-bg));
       --news-hover: color-mix(in srgb, var(--news-accent) 3%, var(--news-bg));
     }
   }
@@ -92,10 +103,11 @@ news_items:
   .research-news .news-month {
     display: flex;
     align-items: center;
-    gap: 0.85rem;
-    margin: 2.1rem 0 0.4rem;
+    gap: 0.8rem;
+    margin: 2rem 0 0.5rem;
     color: var(--news-text);
-    font: 500 1.18rem/1.5 var(--news-font);
+    font: 600 1.28rem/1.45 var(--research-news-font);
+    letter-spacing: normal;
   }
 
   .research-news .news-month:first-child {
@@ -104,7 +116,7 @@ news_items:
 
   .news-month::before {
     content: "";
-    width: 3px;
+    flex: 0 0 3px;
     height: 1em;
     border-radius: 3px;
     background: var(--news-accent);
@@ -117,91 +129,114 @@ news_items:
     background: var(--news-line);
   }
 
-  /* 每条消息的三列：日期 / 标题与结果 / 展开按钮 */
+  /* 每条消息依次为：日期、标题与结果、展开按钮。 */
   .research-news .news-row {
     appearance: none;
     display: grid;
-    grid-template-columns: 4.6rem minmax(0, 1fr) 1.75rem;
-    align-items: start;
-    column-gap: 1.1rem;
+    grid-template-columns: 3.5rem minmax(0, 1fr) 1.65rem;
+    align-items: center;
+    column-gap: 1rem;
     width: 100%;
     margin: 0;
-    padding: 1.05rem 0.8rem;
+    padding: 1rem 0.75rem;
     border: 0;
     border-bottom: 1px solid var(--news-line);
     border-radius: 0;
     background: var(--news-bg);
     color: var(--news-text);
-    font: 400 1rem/1.5 var(--news-font);
+    font: inherit;
     text-align: left;
     cursor: pointer;
-    transition: background-color 160ms ease, transform 160ms ease,
-                box-shadow 160ms ease;
+    transition: transform 170ms ease, background-color 170ms ease,
+                box-shadow 170ms ease;
   }
 
-  .news-date {
-    padding-top: 0.12rem;
-    color: var(--news-secondary);
-    font-size: 0.94rem;
-    font-weight: 500;
-    line-height: 1.55;
-    font-variant-numeric: tabular-nums;
+  /* 左侧日期：紫色数字在上，“日”在下，右侧以细线分隔。 */
+  .research-news .news-date {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.2rem;
+    width: 100%;
+    padding: 0.12rem 0.65rem 0.12rem 0;
+    border-right: 1px solid var(--news-line);
+    text-align: center;
     white-space: nowrap;
   }
 
+  .news-day-number {
+    color: var(--news-accent);
+    font: 400 1.55rem/1 "Times New Roman", Times, serif;
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+
+  .news-day-unit {
+    color: var(--news-muted);
+    font: 400 0.78rem/1.2 "Songti SC", "SimSun", "Noto Serif CJK SC", serif;
+  }
+
+  /* 第一行是成果名称，第二行是录用、立项或入选结果。 */
   .news-copy {
     display: grid;
     min-width: 0;
-    gap: 0.28rem;
+    gap: 0.23rem;
   }
 
-  .news-title,
-  .news-outcome {
+  .research-news .news-title {
     display: block;
-    margin: 0;
-    text-align: left;
+    color: var(--news-text);
+    font: 400 1.12rem/1.45 var(--research-news-font);
+    letter-spacing: normal;
     overflow-wrap: break-word;
   }
 
-  .news-title {
+  .research-news .news-outcome {
+    display: block;
     color: var(--news-text);
-    font-size: 1.04rem;
-    font-weight: 500;
-    line-height: 1.52;
+    font: 400 1rem/1.55 var(--research-news-font);
+    overflow-wrap: break-word;
   }
 
-  .news-outcome {
-    color: var(--news-secondary);
-    font-size: 0.95rem;
-    font-weight: 400;
-    line-height: 1.55;
+  .research-news strong.news-key {
+    color: inherit;
+    font-family: inherit;
+    font-size: inherit;
+    font-style: normal;
+    font-weight: 700;
+  }
+
+  .news-count {
+    white-space: nowrap;
   }
 
   .news-plus {
-    align-self: center;
     justify-self: end;
     display: grid;
     place-items: center;
-    width: 1.6rem;
-    height: 1.6rem;
+    width: 1.55rem;
+    height: 1.55rem;
     border: 1px solid var(--news-line);
     border-radius: 50%;
     color: var(--news-accent);
-    font: 400 1rem/1 var(--news-font);
+    font: 400 1.05rem/1 var(--research-news-font);
+    transition: border-color 170ms ease, transform 170ms ease;
   }
 
+  /* 悬浮、点按及键盘操作 */
   @media (hover: hover) {
     .research-news .news-row:hover {
       position: relative;
       z-index: 1;
       transform: translateY(-2px);
-      border-radius: 7px;
+      border-radius: 6px;
       background: var(--news-hover);
-      box-shadow: 0 4px 12px rgba(45, 28, 42, 0.07);
+      box-shadow: 0 4px 12px rgba(45, 28, 42, 0.08);
     }
 
     .news-row:hover .news-plus {
       border-color: var(--news-accent);
+      transform: scale(1.08);
     }
   }
 
@@ -215,11 +250,12 @@ news_items:
     outline-offset: 2px;
   }
 
-  /* 消息详情 */
+  /* 详情弹窗 */
   .research-news .news-dialog {
     position: fixed;
     inset: 0;
-    width: min(40rem, calc(100% - 2rem));
+    width: min(41rem, calc(100% - 2rem));
+    height: fit-content;
     max-height: 85vh;
     max-height: 85dvh;
     margin: auto;
@@ -227,12 +263,12 @@ news_items:
     overflow-y: auto;
     overscroll-behavior: contain;
     border: 1px solid var(--news-line);
-    border-radius: 14px;
+    border-radius: 12px;
     background: var(--news-bg);
     color: var(--news-text);
-    font: 400 1rem/1.7 var(--news-font);
+    font: 400 1.04rem/1.75 var(--research-news-font);
     text-align: left;
-    box-shadow: 0 18px 64px rgba(0, 0, 0, 0.22);
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.22);
   }
 
   .news-dialog::backdrop {
@@ -240,16 +276,16 @@ news_items:
   }
 
   .news-dialog[open] {
-    animation: research-news-open 200ms ease-out;
+    animation: news-dialog-in 200ms ease-out;
   }
 
-  @keyframes research-news-open {
+  @keyframes news-dialog-in {
     from { opacity: 0; transform: translateY(12px); }
     to   { opacity: 1; transform: translateY(0); }
   }
 
   .news-panel {
-    padding: clamp(1.2rem, 4vw, 2rem);
+    padding: clamp(1.25rem, 4vw, 2rem);
   }
 
   .news-panel-top {
@@ -257,9 +293,9 @@ news_items:
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    margin-bottom: 1rem;
-    color: var(--news-secondary);
-    font-size: 0.92rem;
+    margin-bottom: 0.9rem;
+    color: var(--news-muted);
+    font-size: 0.98rem;
   }
 
   .news-panel-top form {
@@ -267,9 +303,9 @@ news_items:
   }
 
   .news-close {
-    padding: 0.25rem 0.75rem;
+    padding: 0.2rem 0.75rem;
     border: 1px solid var(--news-line);
-    border-radius: 6px;
+    border-radius: 5px;
     background: transparent;
     color: var(--news-text);
     font: inherit;
@@ -282,27 +318,27 @@ news_items:
   }
 
   .research-news .news-panel-title {
-    margin: 0 0 0.5rem;
+    margin: 0 0 0.55rem;
     color: var(--news-text);
-    font: 500 clamp(1.2rem, 3vw, 1.45rem)/1.5 var(--news-font);
+    font: 400 clamp(1.3rem, 3vw, 1.55rem)/1.4 var(--research-news-font);
+    letter-spacing: normal;
     text-align: left;
     overflow-wrap: break-word;
   }
 
   .research-news .news-panel-result {
     margin: 0 0 1rem;
-    padding-bottom: 1rem;
+    padding-bottom: 0.9rem;
     border-bottom: 1px solid var(--news-line);
-    color: var(--news-secondary);
-    font-weight: 400;
+    color: var(--news-text);
+    font: 400 1.04rem/1.6 var(--research-news-font);
     text-align: left;
   }
 
   .research-news .news-panel-text {
     margin: 0.75rem 0 0;
     color: var(--news-text);
-    font-weight: 400;
-    line-height: 1.85;
+    font: inherit;
     text-align: left;
   }
 
@@ -319,32 +355,29 @@ news_items:
     text-underline-offset: 0.2em;
   }
 
-  /* 小屏幕把日期放在标题上方，给长英文题目留足宽度 */
+  /* 手机端同样将日期放在左侧，缩窄两侧列宽。 */
   @media (max-width: 600px) {
     .research-news .news-row {
-      grid-template-columns: minmax(0, 1fr) 1.5rem;
-      column-gap: 0.75rem;
-      row-gap: 0.3rem;
-      padding: 0.9rem 0.25rem;
+      grid-template-columns: 2.65rem minmax(0, 1fr) 1.4rem;
+      column-gap: 0.65rem;
+      padding: 0.85rem 0.25rem;
     }
 
-    .news-date {
-      grid-column: 1;
-      grid-row: 1;
-      padding: 0;
-      font-size: 0.88rem;
+    .research-news .news-date {
+      padding-right: 0.4rem;
     }
 
-    .news-copy {
-      grid-column: 1;
-      grid-row: 2;
+    .news-day-number {
+      font-size: 1.35rem;
+    }
+
+    .research-news .news-title {
+      font-size: 1.07rem;
     }
 
     .news-plus {
-      grid-column: 2;
-      grid-row: 1 / span 2;
-      width: 1.45rem;
-      height: 1.45rem;
+      width: 1.4rem;
+      height: 1.4rem;
     }
   }
 
@@ -352,6 +385,8 @@ news_items:
     .research-news .news-row,
     .research-news .news-row:hover,
     .research-news .news-row:active,
+    .news-row .news-plus,
+    .news-row:hover .news-plus,
     .news-dialog[open] {
       transition: none;
       animation: none;
@@ -379,14 +414,17 @@ news_items:
       {% assign item_number = item_number | plus: 1 %}
       {% assign dialog_id = "research-news-detail-" | append: item_number %}
 
+      {% comment %}
+        列表和弹窗共用这段结果，确保两处文字和加粗方式一致。
+      {% endcomment %}
       {% capture outcome %}
         {% case item.type %}
           {% when "project" %}
-            获批“{{ item.venue | escape }}”
+            获批“<strong class="news-key">{{ item.venue | escape }}</strong>”
           {% when "esi" %}
-            第 {{ item.times }} 次入选“{{ item.venue | escape }}”
+            <strong class="news-key news-count">第 {{ item.times }} 次</strong>入选“<strong class="news-key">{{ item.venue | escape }}</strong>”
           {% else %}
-            获 <span lang="en">{{ item.venue | escape }}</span> 录用
+            获 <strong class="news-key" lang="en">{{ item.venue | escape }}</strong> 录用
         {% endcase %}
       {% endcapture %}
 
@@ -398,7 +436,8 @@ news_items:
         <time class="news-date"
               datetime="{{ item.date }}"
               aria-label="{{ item.date | date: '%Y年%-m月%-d日' }}">
-          {{ item.date | date: "%m.%d" }}
+          <span class="news-day-number">{{ item.date | date: "%-d" }}</span>
+          <span class="news-day-unit">日</span>
         </time>
 
         <span class="news-copy">
@@ -415,13 +454,12 @@ news_items:
       <dialog class="news-dialog"
               id="{{ dialog_id }}"
               aria-labelledby="{{ dialog_id }}-title">
-
         <div class="news-panel">
+
           <div class="news-panel-top">
             <time datetime="{{ item.date }}">
               {{ item.date | date: "%Y年%-m月%-d日" }}
             </time>
-
             <form method="dialog">
               <button class="news-close" type="submit" autofocus>关闭</button>
             </form>
@@ -437,7 +475,7 @@ news_items:
 
           {% if item.journal %}
             <p class="news-panel-text">
-              发表期刊：<span lang="en">{{ item.journal | escape }}</span>
+              发表期刊：<strong class="news-key" lang="en">{{ item.journal | escape }}</strong>
             </p>
           {% endif %}
 
@@ -445,7 +483,7 @@ news_items:
 
           {% if item.members %}
             <p class="news-panel-text">
-              项目成员：{{ item.members | escape }}。恭喜四位同学！🎉
+              项目成员：{{ item.members | escape }}。恭喜各位同学！🎉
             </p>
           {% endif %}
 
@@ -461,6 +499,7 @@ news_items:
               {% endif %}
             </div>
           {% endif %}
+
         </div>
       </dialog>
     {% endfor %}
@@ -478,6 +517,7 @@ news_items:
         if (!dialog.open) dialog.showModal();
       });
 
+      // 点遮罩、点“关闭”或按 Esc 均可退出详情。
       dialog.addEventListener("click", (event) => {
         if (event.target === dialog) dialog.close();
       });
