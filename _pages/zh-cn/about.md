@@ -567,6 +567,15 @@ html[data-theme="dark"] .profile-page {
   （<a href="https://scholar.google.com/citations?user=hs8KAR4AAAAJ&hl=zh-CN">谷歌学术主页</a>）
 </p>
 
+<a href="../research-news/"
+   style="display: inline-block; margin-left: 1rem; padding: 0.3rem 0.8rem;
+          border: 1px solid currentColor; border-radius: 6px;
+          color: var(--global-theme-color, #b509ac); font-size: 1rem;
+          font-weight: 500; line-height: 1.4; vertical-align: middle;
+          text-decoration: none;">
+  最新消息
+</a>
+
 <!-- 基本信息 -->
 
 <section class="profile-section">
