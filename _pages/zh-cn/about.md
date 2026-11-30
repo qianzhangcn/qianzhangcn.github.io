@@ -1,4 +1,4 @@
-<img width="1254" height="1254" alt="彩纸飞舞的庆祝礼炮" src="https://github.com/user-attachments/assets/6daa5017-1cd4-4226-8d3d-6d5217c3ec41" />---
+---
 page_id: about
 layout: about
 title: "个人主页"
