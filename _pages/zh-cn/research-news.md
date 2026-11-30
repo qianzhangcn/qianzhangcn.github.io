@@ -5,8 +5,7 @@ title: "最新消息（News）🎉"
 permalink: /research-news/
 nav: false
 
-# 以后添加消息，只需在 news_items 中复制对应类型的一条记录。
-# paper：论文录用；project：项目获批；esi：ESI 高被引论文。
+# paper：论文录用；project：项目获批；esi：ESI 高被引论文
 news_items:
   - date: "2026-11-20"
     type: paper
@@ -59,23 +58,30 @@ news_items:
 ---
 
 <style>
+  /* 英文和数字用 Times New Roman；中文用微软雅黑或苹方。 */
   :root {
     --research-news-font:
       "Times New Roman", Times, "Liberation Serif",
-      "Songti SC", "SimSun", "STSong", "Noto Serif CJK SC", serif;
+      "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    --research-news-ink: #000;
   }
 
-  /* 页面主标题由 Jekyll 的 page 布局生成。 */
+  html[data-theme="dark"] {
+    --research-news-ink: #f5f5f5;
+  }
+
+  /* Jekyll 布局生成的页面主标题 */
   body:has(#research-news) .post-header .post-title {
+    color: var(--research-news-ink);
     font-family: var(--research-news-font);
-    font-weight: 400;
+    font-weight: 700;
     letter-spacing: normal;
   }
 
   .research-news {
-    --news-text: var(--global-text-color, #282428);
+    --news-text: var(--global-text-color, #262626);
     --news-bg: var(--global-bg-color, #fff);
-    --news-line: var(--global-divider-color, #e4dfe4);
+    --news-line: var(--global-divider-color, #e5e5e5);
     --news-accent: var(--global-theme-color, #b02096);
     --news-muted: var(--news-text);
     --news-hover: var(--news-bg);
@@ -105,9 +111,8 @@ news_items:
     align-items: center;
     gap: 0.8rem;
     margin: 2rem 0 0.5rem;
-    color: var(--news-text);
-    font: 600 1.28rem/1.45 var(--research-news-font);
-    letter-spacing: normal;
+    color: var(--research-news-ink);
+    font: 700 1.25rem/1.45 var(--research-news-font);
   }
 
   .research-news .news-month:first-child {
@@ -129,7 +134,7 @@ news_items:
     background: var(--news-line);
   }
 
-  /* 每条消息依次为：日期、标题与结果、展开按钮。 */
+  /* 每条消息：日期 | 成果名称和结果 | 展开按钮 */
   .research-news .news-row {
     appearance: none;
     display: grid;
@@ -151,8 +156,8 @@ news_items:
                 box-shadow 170ms ease;
   }
 
-  /* 左侧日期：紫色数字在上，“日”在下，右侧以细线分隔。 */
-  .research-news .news-date {
+  /* 左侧日期：紫色数字在上，“日”在下。 */
+  .news-date {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -173,37 +178,39 @@ news_items:
 
   .news-day-unit {
     color: var(--news-muted);
-    font: 400 0.78rem/1.2 "Songti SC", "SimSun", "Noto Serif CJK SC", serif;
+    font: 400 0.77rem/1.2 var(--research-news-font);
   }
 
-  /* 第一行是成果名称，第二行是录用、立项或入选结果。 */
   .news-copy {
     display: grid;
     min-width: 0;
-    gap: 0.23rem;
+    gap: 0.28rem;
   }
 
+  /* 所有论文题目、项目题目统一黑色加粗。 */
   .research-news .news-title {
     display: block;
-    color: var(--news-text);
-    font: 400 1.12rem/1.45 var(--research-news-font);
+    margin: 0;
+    color: var(--research-news-ink);
+    font: 700 1.1rem/1.48 var(--research-news-font);
     letter-spacing: normal;
     overflow-wrap: break-word;
   }
 
   .research-news .news-outcome {
     display: block;
+    margin: 0;
     color: var(--news-text);
-    font: 400 1rem/1.55 var(--research-news-font);
+    font: 400 1rem/1.6 var(--research-news-font);
     overflow-wrap: break-word;
   }
 
-  .research-news strong.news-key {
-    color: inherit;
-    font-family: inherit;
-    font-size: inherit;
-    font-style: normal;
+  /* 录用期刊单独加粗；项目获批和 ESI 入选结果整句加粗。 */
+  .research-news .news-key {
+    color: var(--research-news-ink);
+    font-family: var(--research-news-font);
     font-weight: 700;
+    font-style: normal;
   }
 
   .news-count {
@@ -219,11 +226,10 @@ news_items:
     border: 1px solid var(--news-line);
     border-radius: 50%;
     color: var(--news-accent);
-    font: 400 1.05rem/1 var(--research-news-font);
+    font: 400 1.05rem/1 "Times New Roman", Times, serif;
     transition: border-color 170ms ease, transform 170ms ease;
   }
 
-  /* 悬浮、点按及键盘操作 */
   @media (hover: hover) {
     .research-news .news-row:hover {
       position: relative;
@@ -266,7 +272,7 @@ news_items:
     border-radius: 12px;
     background: var(--news-bg);
     color: var(--news-text);
-    font: 400 1.04rem/1.75 var(--research-news-font);
+    font: 400 1rem/1.8 var(--research-news-font);
     text-align: left;
     box-shadow: 0 18px 60px rgba(0, 0, 0, 0.22);
   }
@@ -276,10 +282,10 @@ news_items:
   }
 
   .news-dialog[open] {
-    animation: news-dialog-in 200ms ease-out;
+    animation: research-news-open 200ms ease-out;
   }
 
-  @keyframes news-dialog-in {
+  @keyframes research-news-open {
     from { opacity: 0; transform: translateY(12px); }
     to   { opacity: 1; transform: translateY(0); }
   }
@@ -295,7 +301,7 @@ news_items:
     gap: 1rem;
     margin-bottom: 0.9rem;
     color: var(--news-muted);
-    font-size: 0.98rem;
+    font-size: 0.96rem;
   }
 
   .news-panel-top form {
@@ -317,10 +323,11 @@ news_items:
     color: var(--news-accent);
   }
 
+  /* 弹窗中的题目也加粗。 */
   .research-news .news-panel-title {
     margin: 0 0 0.55rem;
-    color: var(--news-text);
-    font: 400 clamp(1.3rem, 3vw, 1.55rem)/1.4 var(--research-news-font);
+    color: var(--research-news-ink);
+    font: 700 clamp(1.25rem, 3vw, 1.5rem)/1.45 var(--research-news-font);
     letter-spacing: normal;
     text-align: left;
     overflow-wrap: break-word;
@@ -331,7 +338,7 @@ news_items:
     padding-bottom: 0.9rem;
     border-bottom: 1px solid var(--news-line);
     color: var(--news-text);
-    font: 400 1.04rem/1.6 var(--research-news-font);
+    font: 400 1rem/1.65 var(--research-news-font);
     text-align: left;
   }
 
@@ -355,7 +362,7 @@ news_items:
     text-underline-offset: 0.2em;
   }
 
-  /* 手机端同样将日期放在左侧，缩窄两侧列宽。 */
+  /* 手机端保留左侧日期栏。 */
   @media (max-width: 600px) {
     .research-news .news-row {
       grid-template-columns: 2.65rem minmax(0, 1fr) 1.4rem;
@@ -363,7 +370,7 @@ news_items:
       padding: 0.85rem 0.25rem;
     }
 
-    .research-news .news-date {
+    .news-date {
       padding-right: 0.4rem;
     }
 
@@ -372,7 +379,7 @@ news_items:
     }
 
     .research-news .news-title {
-      font-size: 1.07rem;
+      font-size: 1.06rem;
     }
 
     .news-plus {
@@ -395,7 +402,7 @@ news_items:
   }
 </style>
 
-<div class="research-news" id="research-news">
+<div class="research-news" id="research-news" lang="zh-CN">
   {% assign news_dates = page.news_items | map: "date" | uniq | sort | reverse %}
   {% assign previous_month = "" %}
   {% assign item_number = 0 %}
@@ -413,16 +420,17 @@ news_items:
     {% for item in day_items %}
       {% assign item_number = item_number | plus: 1 %}
       {% assign dialog_id = "research-news-detail-" | append: item_number %}
+      {% assign full_date = item.date | date: "%Y年%-m月%-d日" %}
 
       {% comment %}
-        列表和弹窗共用这段结果，确保两处文字和加粗方式一致。
+        列表和弹窗共用同一段结果文字，确保加粗方式一致。
       {% endcomment %}
       {% capture outcome %}
         {% case item.type %}
           {% when "project" %}
-            获批“<strong class="news-key">{{ item.venue | escape }}</strong>”
+            <strong class="news-key">获批“{{ item.venue | escape }}”</strong>
           {% when "esi" %}
-            <strong class="news-key news-count">第 {{ item.times }} 次</strong>入选“<strong class="news-key">{{ item.venue | escape }}</strong>”
+            <strong class="news-key"><span class="news-count">第 {{ item.times }} 次</span>入选“{{ item.venue | escape }}”</strong>
           {% else %}
             获 <strong class="news-key" lang="en">{{ item.venue | escape }}</strong> 录用
         {% endcase %}
@@ -435,16 +443,16 @@ news_items:
 
         <time class="news-date"
               datetime="{{ item.date }}"
-              aria-label="{{ item.date | date: '%Y年%-m月%-d日' }}">
+              aria-label="{{ full_date }}">
           <span class="news-day-number">{{ item.date | date: "%-d" }}</span>
           <span class="news-day-unit">日</span>
         </time>
 
         <span class="news-copy">
-          <span class="news-title"
-                {% unless item.type == "project" %}lang="en"{% endunless %}>
+          <strong class="news-title"
+                  {% unless item.type == "project" %}lang="en"{% endunless %}>
             {{ item.title | escape }}
-          </span>
+          </strong>
           <span class="news-outcome">{{ outcome | strip }}</span>
         </span>
 
@@ -457,9 +465,8 @@ news_items:
         <div class="news-panel">
 
           <div class="news-panel-top">
-            <time datetime="{{ item.date }}">
-              {{ item.date | date: "%Y年%-m月%-d日" }}
-            </time>
+            <time datetime="{{ item.date }}">{{ full_date }}</time>
+
             <form method="dialog">
               <button class="news-close" type="submit" autofocus>关闭</button>
             </form>
@@ -517,11 +524,12 @@ news_items:
         if (!dialog.open) dialog.showModal();
       });
 
-      // 点遮罩、点“关闭”或按 Esc 均可退出详情。
+      // 点击遮罩关闭弹窗；点击正文时可以选字、阅读或打开论文链接。
       dialog.addEventListener("click", (event) => {
         if (event.target === dialog) dialog.close();
       });
 
+      // 点击“关闭”、点击遮罩或按 Esc 后，焦点回到原消息。
       dialog.addEventListener("close", () => {
         row.focus({ preventScroll: true });
       });
