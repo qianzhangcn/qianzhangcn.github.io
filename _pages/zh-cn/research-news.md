@@ -29,6 +29,8 @@ news_items:
     times: 3
     journal: "IEEE Transactions on Wireless Communications"
     intro: "本工作研究离散超大规模可重构智能表面辅助的近场多用户 MIMO 通信。论文围绕两个相关问题展开：如何利用多分辨率码本在近场空间中搜索合适的波束，以及如何在多个用户同时通信时管理用户间干扰。"
+    ieee: "https://ieeexplore.ieee.org/abstract/document/11139112"
+    arxiv: "https://arxiv.org/abs/2508.18582"
 
   - date: "2026-11-15"
     type: esi
@@ -37,6 +39,8 @@ news_items:
     times: 4
     journal: "IEEE Communications Letters"
     intro: "本工作研究流体天线辅助通感一体化系统中的通信和速率最大化问题。论文利用流体天线位置可调的特点，设计高效的优化算法，在兼顾感知需求的同时提升通信和速率。"
+    ieee: "https://ieeexplore.ieee.org/abstract/document/10772590"
+    arxiv: "https://arxiv.org/abs/2405.06516"
 
   - date: "2026-11-10"
     type: paper
@@ -49,12 +53,16 @@ news_items:
     title: "Enhanced information security via wave-field selectivity and structured wavefront manipulation"
     venue: "IEEE Transactions on Wireless Communications"
     intro: "本工作从无线电波的空间分布出发，研究波场选择性与结构化波前调控在安全传输中的作用。论文关注如何通过波前设计改变不同空间位置的信号接收条件，进而增强无线信息传输的安全性。"
+    ieee: "https://ieeexplore.ieee.org/abstract/document/11723250"
+    arxiv: "https://arxiv.org/abs/2512.19702"
 
   - date: "2026-09-28"
     type: paper
     title: "RIS-assisted multiuser NOMA networks with imperfect CSI under transceiver hardware impairments"
     venue: "IEEE Internet of Things Journal"
     intro: "在实际无线网络中，信道状态信息的估计误差与收发机硬件损伤可能同时存在。本工作面向可重构智能表面辅助的多用户非正交多址接入网络，研究上述两类非理想因素共同作用下的多用户通信问题。"
+    ieee: "https://ieeexplore.ieee.org/document/11720371"
+    arxiv: "https://arxiv.org/abs/2609.34129"
 
   - date: "2026-09-23"
     type: esi
@@ -63,6 +71,8 @@ news_items:
     times: 2
     journal: "IEEE Transactions on Wireless Communications"
     intro: "本工作研究离散超大规模可重构智能表面辅助的近场多用户 MIMO 通信，围绕近场波束搜索与多用户干扰管理展开。"
+    ieee: "https://ieeexplore.ieee.org/abstract/document/11139112"
+    arxiv: "https://arxiv.org/abs/2508.18582"
 
   - date: "2026-09-23"
     type: esi
@@ -71,6 +81,8 @@ news_items:
     times: 3
     journal: "IEEE Communications Letters"
     intro: "本工作研究流体天线辅助通感一体化系统中的和速率最大化，利用天线位置可调的特点，设计兼顾通信速率与感知需求的优化算法。"
+    ieee: "https://ieeexplore.ieee.org/abstract/document/10772590"
+    arxiv: "https://arxiv.org/abs/2405.06516"
 ---
 
 <style>
