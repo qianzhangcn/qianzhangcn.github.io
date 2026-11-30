@@ -564,29 +564,9 @@ html[data-theme="dark"] .profile-page {
 
 <p class="profile-welcome">
   欢迎访问我的个人主页！
-  （<a href="https://scholar.google.com/citations?user=hs8KAR4AAAAJ&hl=zh-CN">谷歌学术主页</a>）
+  [<a href="https://scholar.google.com/citations?user=hs8KAR4AAAAJ&hl=zh-CN">谷歌学术主页</a>]
 </p>
 
-<a href="../research-news/"
-     style="display: inline-block;
-            vertical-align: middle;
-            margin-left: 1rem;
-            padding: 0.3rem 0.8rem;
-            border: 1px solid currentColor;
-            border-radius: 6px;
-            background: transparent;
-            color: var(--global-theme-color, #b509ac);
-            font-size: 1rem;
-            font-weight: 500;
-            line-height: 1.4;
-            text-decoration: none;
-            white-space: nowrap;
-            transition: none !important;
-            animation: none !important;
-            transform: none !important;
-            box-shadow: none !important;">
-    最新消息（News）🎉
-</a>
 
 <!-- 基本信息 -->
 
