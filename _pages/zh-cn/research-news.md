@@ -1,9 +1,10 @@
 ---
 layout: page
 page_id: research_news
-title: 最新消息
+title: 最新消息（News）🎉
 permalink: /research-news/
 nav: false
+
 
 # 新增消息时，复制下面相应类型的一条记录即可。
 # paper = 论文录用，project = 项目获批，esi = ESI 高被引论文。
