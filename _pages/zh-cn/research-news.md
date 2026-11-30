@@ -1,34 +1,83 @@
+---
+layout: page
+page_id: research_news
+title: 最新消息（News）🎉
+permalink: /research-news/
+nav: false
+
+# paper = 论文录用，project = 项目获批，esi = ESI 高被引论文
+news_items:
+  - date: "2026-11-20"
+    type: paper
+    title: "Hierarchical sub-array beam training for flexible intelligent metasurface-enabled hybrid near-far-field multiuser communications"
+    venue: "IEEE Journal on Selected Areas in Communications"
+    intro: "在混合近远场多用户通信中，近场用户需要波束聚焦，远场用户则主要依赖波束指向。本工作面向柔性智能超表面辅助的通信系统，提出分层子阵列波束训练方法，结合阵列几何相位补偿、滑动采样与近远场自适应切换，为处于不同传播区域的用户搜索合适的波束。"
+    ieee: "https://ieeexplore.ieee.org/document/11816103"
+    arxiv: "https://arxiv.org/abs/2611.28539"
+
+  - date: "2026-11-16"
+    type: project
+    title: "面向校园配送的主动视觉与强化学习小车系统"
+    venue: "大学生创新创业训练计划项目"
+    intro: "本项目面向校园配送场景，研究配送小车如何主动观察周围环境，并根据视觉信息选择行驶动作。项目将主动视觉与强化学习相结合，探索从环境感知到自主行驶决策的实现方法。"
+    members: "王鹿涵、张烨楠、李森波、谭皓明"
+
+  - date: "2026-11-16"
+    type: esi
+    title: "Multi-Resolution Codebook Design and Multiuser Interference Management for Discrete XL-RIS-Aided Near-Field MIMO Systems"
+    venue: "ESI 全球前 1% 高被引论文"
+    times: 3
+    journal: "IEEE Transactions on Wireless Communications"
+    intro: "本工作研究离散超大规模可重构智能表面辅助的近场多用户 MIMO 通信。论文围绕两个相关问题展开：如何利用多分辨率码本在近场空间中搜索合适的波束，以及如何在多个用户同时通信时管理用户间干扰。"
+
+  - date: "2026-11-15"
+    type: esi
+    title: "An Efficient Sum-Rate Maximization Algorithm for Fluid Antenna-Assisted ISAC System"
+    venue: "ESI 全球前 1% 高被引论文"
+    times: 4
+    journal: "IEEE Communications Letters"
+    intro: "本工作研究流体天线辅助通感一体化系统中的通信和速率最大化问题。论文利用流体天线位置可调的特点，设计高效的优化算法，在兼顾感知需求的同时提升通信和速率。"
+
+  - date: "2026-11-10"
+    type: paper
+    title: "Joint beamforming and antenna position optimization for fluid antenna-aided ISAC systems"
+    venue: "China Communications"
+    intro: "流体天线的位置变化会改变无线信道的空间响应，进而影响波束成形的效果。本工作研究流体天线辅助通感一体化系统中的波束成形与天线位置联合优化，探索如何利用天线位置这一空间自由度协调通信与感知需求。"
+
+  - date: "2026-10-03"
+    type: paper
+    title: "Enhanced information security via wave-field selectivity and structured wavefront manipulation"
+    venue: "IEEE Transactions on Wireless Communications"
+    intro: "本工作从无线电波的空间分布出发，研究波场选择性与结构化波前调控在安全传输中的作用。论文关注如何通过波前设计改变不同空间位置的信号接收条件，进而增强无线信息传输的安全性。"
+
+  - date: "2026-09-28"
+    type: paper
+    title: "RIS-assisted multiuser NOMA networks with imperfect CSI under transceiver hardware impairments"
+    venue: "IEEE Internet of Things Journal"
+    intro: "在实际无线网络中，信道状态信息的估计误差与收发机硬件损伤可能同时存在。本工作面向可重构智能表面辅助的多用户非正交多址接入网络，研究上述两类非理想因素共同作用下的多用户通信问题。"
+---
+
 <style>
-  :root {
-    --research-news-font:
-      "Times New Roman", Times, "Liberation Serif",
-      "Songti SC", "SimSun", "STSong", "Noto Serif CJK SC", serif;
-  }
-
-  /* 页面大标题由 Jekyll 布局生成，位置在新闻列表外。 */
-  body:has(#research-news) .post-header .post-title {
-    font-family: var(--research-news-font);
-    font-weight: 400;
-    letter-spacing: normal;
-  }
-
   .research-news {
-    --news-text: var(--global-text-color, #262327);
-    --news-bg: var(--global-bg-color, #fff);
-    --news-line: var(--global-divider-color, #e5e1e5);
-    --news-accent: var(--global-theme-color, #a52387);
-    --news-muted: var(--news-text);
+    --news-accent: var(--global-theme-color, #a32187);
+    --news-bg: var(--global-bg-color, #ffffff);
+    --news-text: var(--global-text-color, #29262d);
+    --news-secondary: var(--global-text-color, #49444c);
+    --news-line: var(--global-divider-color, #e5e1e7);
     --news-hover: var(--news-bg);
+    --news-font: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 "PingFang SC", "Microsoft YaHei", sans-serif;
 
     margin: 1.6rem 0 3.5rem;
     color: var(--news-text);
-    font: 400 1rem/1.65 var(--research-news-font);
+    font-family: var(--news-font);
+    font-weight: 400;
     text-align: left;
   }
 
   @supports (color: color-mix(in srgb, black, white)) {
     .research-news {
-      --news-muted: color-mix(in srgb, var(--news-text) 76%, var(--news-bg));
+      --news-secondary: color-mix(in srgb, var(--news-text) 75%, var(--news-bg));
       --news-hover: color-mix(in srgb, var(--news-accent) 3%, var(--news-bg));
     }
   }
@@ -39,15 +88,14 @@
     box-sizing: border-box;
   }
 
-  /* 月份：用字号、留白和短色线区分层级。 */
+  /* 月份标题 */
   .research-news .news-month {
     display: flex;
     align-items: center;
-    gap: 0.8rem;
-    margin: 2rem 0 0.35rem;
+    gap: 0.85rem;
+    margin: 2.1rem 0 0.4rem;
     color: var(--news-text);
-    font: 400 1.3rem/1.4 var(--research-news-font);
-    letter-spacing: normal;
+    font: 500 1.18rem/1.5 var(--news-font);
   }
 
   .research-news .news-month:first-child {
@@ -57,7 +105,7 @@
   .news-month::before {
     content: "";
     width: 3px;
-    height: 0.95em;
+    height: 1em;
     border-radius: 3px;
     background: var(--news-accent);
   }
@@ -69,74 +117,64 @@
     background: var(--news-line);
   }
 
-  /* 三列共用固定边界：日期、成果、展开按钮。 */
+  /* 每条消息的三列：日期 / 标题与结果 / 展开按钮 */
   .research-news .news-row {
     appearance: none;
     display: grid;
-    grid-template-columns: 4.5rem minmax(0, 1fr) 1.65rem;
-    column-gap: 1rem;
+    grid-template-columns: 4.6rem minmax(0, 1fr) 1.75rem;
     align-items: start;
+    column-gap: 1.1rem;
     width: 100%;
     margin: 0;
-    padding: 1.05rem 0.75rem;
+    padding: 1.05rem 0.8rem;
     border: 0;
     border-bottom: 1px solid var(--news-line);
     border-radius: 0;
     background: var(--news-bg);
     color: var(--news-text);
-    font: inherit;
+    font: 400 1rem/1.5 var(--news-font);
     text-align: left;
     cursor: pointer;
     transition: background-color 160ms ease, transform 160ms ease,
                 box-shadow 160ms ease;
   }
 
-  .research-news .news-date {
+  .news-date {
     padding-top: 0.12rem;
-    color: var(--news-muted);
-    font: 400 1rem/1.5 var(--research-news-font);
-    font-variant-numeric: lining-nums tabular-nums;
+    color: var(--news-secondary);
+    font-size: 0.94rem;
+    font-weight: 500;
+    line-height: 1.55;
+    font-variant-numeric: tabular-nums;
     white-space: nowrap;
   }
 
   .news-copy {
     display: grid;
     min-width: 0;
-    gap: 0.23rem;
+    gap: 0.28rem;
   }
 
-  /* 第一行：英文论文题目或中文项目名称，统一常规字重。 */
-  .research-news .news-title {
+  .news-title,
+  .news-outcome {
     display: block;
     margin: 0;
-    color: var(--news-text);
-    font: 400 1.12rem/1.45 var(--research-news-font);
-    letter-spacing: normal;
     text-align: left;
     overflow-wrap: break-word;
   }
 
-  /* 第二行：结果说明。普通文字和加粗文字共用同一字号。 */
-  .research-news .news-outcome {
-    display: block;
-    margin: 0;
+  .news-title {
     color: var(--news-text);
-    font: 400 1rem/1.55 var(--research-news-font);
-    text-align: left;
-    overflow-wrap: break-word;
+    font-size: 1.04rem;
+    font-weight: 500;
+    line-height: 1.52;
   }
 
-  /* 只强调期刊名、项目类别、高被引次数和称号。 */
-  .research-news strong.news-key {
-    color: inherit;
-    font-family: inherit;
-    font-size: inherit;
-    font-style: normal;
-    font-weight: 700;
-  }
-
-  .news-count {
-    white-space: nowrap;
+  .news-outcome {
+    color: var(--news-secondary);
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.55;
   }
 
   .news-plus {
@@ -144,12 +182,12 @@
     justify-self: end;
     display: grid;
     place-items: center;
-    width: 1.55rem;
-    height: 1.55rem;
+    width: 1.6rem;
+    height: 1.6rem;
     border: 1px solid var(--news-line);
     border-radius: 50%;
     color: var(--news-accent);
-    font: 400 1.05rem/1 var(--research-news-font);
+    font: 400 1rem/1 var(--news-font);
   }
 
   @media (hover: hover) {
@@ -157,8 +195,8 @@
       position: relative;
       z-index: 1;
       transform: translateY(-2px);
+      border-radius: 7px;
       background: var(--news-hover);
-      border-radius: 6px;
       box-shadow: 0 4px 12px rgba(45, 28, 42, 0.07);
     }
 
@@ -177,12 +215,11 @@
     outline-offset: 2px;
   }
 
-  /* 详情弹窗与列表采用相同的字体和强调规则。 */
+  /* 消息详情 */
   .research-news .news-dialog {
     position: fixed;
     inset: 0;
-    width: min(41rem, calc(100% - 2rem));
-    height: fit-content;
+    width: min(40rem, calc(100% - 2rem));
     max-height: 85vh;
     max-height: 85dvh;
     margin: auto;
@@ -190,12 +227,12 @@
     overflow-y: auto;
     overscroll-behavior: contain;
     border: 1px solid var(--news-line);
-    border-radius: 12px;
+    border-radius: 14px;
     background: var(--news-bg);
     color: var(--news-text);
-    font: 400 1.04rem/1.75 var(--research-news-font);
+    font: 400 1rem/1.7 var(--news-font);
     text-align: left;
-    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.22);
+    box-shadow: 0 18px 64px rgba(0, 0, 0, 0.22);
   }
 
   .news-dialog::backdrop {
@@ -203,16 +240,16 @@
   }
 
   .news-dialog[open] {
-    animation: news-dialog-in 200ms ease-out;
+    animation: research-news-open 200ms ease-out;
   }
 
-  @keyframes news-dialog-in {
+  @keyframes research-news-open {
     from { opacity: 0; transform: translateY(12px); }
     to   { opacity: 1; transform: translateY(0); }
   }
 
   .news-panel {
-    padding: clamp(1.25rem, 4vw, 2rem);
+    padding: clamp(1.2rem, 4vw, 2rem);
   }
 
   .news-panel-top {
@@ -220,9 +257,9 @@
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    margin-bottom: 0.9rem;
-    color: var(--news-muted);
-    font-size: 0.98rem;
+    margin-bottom: 1rem;
+    color: var(--news-secondary);
+    font-size: 0.92rem;
   }
 
   .news-panel-top form {
@@ -230,9 +267,9 @@
   }
 
   .news-close {
-    padding: 0.2rem 0.75rem;
+    padding: 0.25rem 0.75rem;
     border: 1px solid var(--news-line);
-    border-radius: 5px;
+    border-radius: 6px;
     background: transparent;
     color: var(--news-text);
     font: inherit;
@@ -240,32 +277,32 @@
   }
 
   .news-close:hover {
-    color: var(--news-accent);
     border-color: var(--news-accent);
+    color: var(--news-accent);
   }
 
   .research-news .news-panel-title {
-    margin: 0 0 0.55rem;
+    margin: 0 0 0.5rem;
     color: var(--news-text);
-    font: 400 clamp(1.3rem, 3vw, 1.55rem)/1.4 var(--research-news-font);
-    letter-spacing: normal;
+    font: 500 clamp(1.2rem, 3vw, 1.45rem)/1.5 var(--news-font);
     text-align: left;
     overflow-wrap: break-word;
   }
 
   .research-news .news-panel-result {
     margin: 0 0 1rem;
-    padding-bottom: 0.9rem;
+    padding-bottom: 1rem;
     border-bottom: 1px solid var(--news-line);
-    color: var(--news-text);
-    font: 400 1.04rem/1.6 var(--research-news-font);
+    color: var(--news-secondary);
+    font-weight: 400;
     text-align: left;
   }
 
   .research-news .news-panel-text {
     margin: 0.75rem 0 0;
     color: var(--news-text);
-    font: inherit;
+    font-weight: 400;
+    line-height: 1.85;
     text-align: left;
   }
 
@@ -282,20 +319,20 @@
     text-underline-offset: 0.2em;
   }
 
-  /* 手机端将日期放到标题上方，给英文长标题留出空间。 */
+  /* 小屏幕把日期放在标题上方，给长英文题目留足宽度 */
   @media (max-width: 600px) {
     .research-news .news-row {
       grid-template-columns: minmax(0, 1fr) 1.5rem;
-      column-gap: 0.65rem;
-      row-gap: 0.22rem;
-      padding: 0.85rem 0.25rem;
+      column-gap: 0.75rem;
+      row-gap: 0.3rem;
+      padding: 0.9rem 0.25rem;
     }
 
-    .research-news .news-date {
+    .news-date {
       grid-column: 1;
       grid-row: 1;
-      padding-top: 0;
-      font-size: 0.92rem;
+      padding: 0;
+      font-size: 0.88rem;
     }
 
     .news-copy {
@@ -306,12 +343,8 @@
     .news-plus {
       grid-column: 2;
       grid-row: 1 / span 2;
-      width: 1.4rem;
-      height: 1.4rem;
-    }
-
-    .research-news .news-title {
-      font-size: 1.07rem;
+      width: 1.45rem;
+      height: 1.45rem;
     }
   }
 
@@ -346,17 +379,14 @@
       {% assign item_number = item_number | plus: 1 %}
       {% assign dialog_id = "research-news-detail-" | append: item_number %}
 
-      {% comment %}
-        列表和弹窗共用同一段结果文字，保证两处的加粗完全一致。
-      {% endcomment %}
       {% capture outcome %}
         {% case item.type %}
           {% when "project" %}
-            获批“<strong class="news-key">{{ item.venue | escape }}</strong>”
+            获批“{{ item.venue | escape }}”
           {% when "esi" %}
-            <strong class="news-key news-count">第 {{ item.times }} 次</strong>入选“<strong class="news-key">{{ item.venue | escape }}</strong>”
+            第 {{ item.times }} 次入选“{{ item.venue | escape }}”
           {% else %}
-            获 <strong class="news-key" lang="en">{{ item.venue | escape }}</strong> 录用
+            获 <span lang="en">{{ item.venue | escape }}</span> 录用
         {% endcase %}
       {% endcapture %}
 
@@ -385,12 +415,13 @@
       <dialog class="news-dialog"
               id="{{ dialog_id }}"
               aria-labelledby="{{ dialog_id }}-title">
-        <div class="news-panel">
 
+        <div class="news-panel">
           <div class="news-panel-top">
             <time datetime="{{ item.date }}">
               {{ item.date | date: "%Y年%-m月%-d日" }}
             </time>
+
             <form method="dialog">
               <button class="news-close" type="submit" autofocus>关闭</button>
             </form>
@@ -406,7 +437,7 @@
 
           {% if item.journal %}
             <p class="news-panel-text">
-              发表期刊：<strong class="news-key" lang="en">{{ item.journal | escape }}</strong>
+              发表期刊：<span lang="en">{{ item.journal | escape }}</span>
             </p>
           {% endif %}
 
@@ -430,7 +461,6 @@
               {% endif %}
             </div>
           {% endif %}
-
         </div>
       </dialog>
     {% endfor %}
