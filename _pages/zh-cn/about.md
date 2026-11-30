@@ -570,7 +570,9 @@ html[data-theme="dark"] .profile-page {
             border: 1px solid currentColor; border-radius: 6px;
             color: var(--global-theme-color, #b509ac); font-size: 1rem;
             font-weight: 500; line-height: 1.4; vertical-align: middle;
-            text-decoration: none;">
+            text-decoration: none;
+            transition: none !important; animation: none !important;
+            transform: none !important; translate: none !important; scale: none !important;">
     最新消息（News）🎉
   </a>
 </p>
