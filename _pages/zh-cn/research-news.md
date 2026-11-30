@@ -220,7 +220,7 @@ news_items:
     display: block;
     margin: 0;
     color: var(--rn-ink);
-    font: 600 16px/1.55 var(--rn-font);
+    font: 400 16px/1.55 var(--rn-font);
     letter-spacing: normal;
     text-align: left;
     overflow-wrap: break-word;
