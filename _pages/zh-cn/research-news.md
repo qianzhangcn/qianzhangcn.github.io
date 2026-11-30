@@ -55,6 +55,22 @@ news_items:
     title: "RIS-assisted multiuser NOMA networks with imperfect CSI under transceiver hardware impairments"
     venue: "IEEE Internet of Things Journal"
     intro: "在实际无线网络中，信道状态信息的估计误差与收发机硬件损伤可能同时存在。本工作面向可重构智能表面辅助的多用户非正交多址接入网络，研究上述两类非理想因素共同作用下的多用户通信问题。"
+
+  - date: "2026-9-23"
+    type: esi
+    title: "Multi-Resolution Codebook Design and Multiuser Interference Management for Discrete XL-RIS-Aided Near-Field MIMO Systems"
+    venue: "ESI 全球前 1% 高被引论文"
+    times: 2
+    journal: "IEEE Transactions on Wireless Communications"
+    intro: "本工作研究离散超大规模可重构智能表面辅助的近场多用户 MIMO 通信。论文围绕两个相关问题展开：如何利用多分辨率码本在近场空间中搜索合适的波束，以及如何在多个用户同时通信时管理用户间干扰。"
+
+  - date: "2026-9-23"
+    type: esi
+    title: "An Efficient Sum-Rate Maximization Algorithm for Fluid Antenna-Assisted ISAC System"
+    venue: "ESI 全球前 1% 高被引论文"
+    times: 3
+    journal: "IEEE Communications Letters"
+    intro: "本工作研究流体天线辅助通感一体化系统中的通信和速率最大化问题。论文利用流体天线位置可调的特点，设计高效的优化算法，在兼顾感知需求的同时提升通信和速率。"
 ---
 
 <style>
