@@ -48,6 +48,13 @@ news_items:
     venue: "China Communications"
     intro: "流体天线的位置变化会改变无线信道的空间响应，进而影响波束成形的效果。本工作研究流体天线辅助通感一体化系统中的波束成形与天线位置联合优化，探索如何利用天线位置这一空间自由度协调通信与感知需求。"
 
+  - date: "2026-11-05"
+    type: project
+    title: "生成式人工智能赋能高校计算机类课程实践教学改革研究"
+    venue: "河北省教育科学“十五五”规划2026年度拟立项课题 - 合作参与（第四位）"
+    intro: ""
+    members: "袁晓铭、曾广杰、丁红卫、张迁、王和兴"
+
   - date: "2026-10-03"
     type: paper
     title: "Enhanced information security via wave-field selectivity and structured wavefront manipulation"
