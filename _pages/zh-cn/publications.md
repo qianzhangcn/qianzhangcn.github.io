@@ -508,7 +508,7 @@ vol. 25, pp. 24587-24602, 2026.
 <span class="etal">et al.</span>,
 "RIS-assisted multiuser NOMA networks with imperfect CSI under transceiver hardware impairments,"
 <span class="journal-name">IEEE Internet of Things Journal</span>,
-2026.
+vol. 13, no. 23, pp. 60374-60387, Dec. 2026.
 <span class="paper-info">(JCR Q1, IF = 8.7)</span>
 <a href="https://ieeexplore.ieee.org/document/11720371">IEEE</a>
 <a href="https://arxiv.org/abs/2512.19702">ArXiv</a>
