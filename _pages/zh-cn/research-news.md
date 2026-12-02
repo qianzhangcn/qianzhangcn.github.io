@@ -20,7 +20,7 @@ news_items:
     title: "面向校园配送的主动视觉与强化学习小车系统"
     venue: "大学生创新创业训练计划项目 - 指导教师"
     intro: "本项目面向校园配送场景，研究配送小车如何主动观察周围环境，并根据视觉信息选择行驶动作。项目将主动视觉与强化学习相结合，探索从环境感知到自主行驶决策的实现方法。"
-    members: "王鹿涵、张烨楠、李森波、谭皓明"
+    members: "王鹿涵、张烨楠、李森波、谭皓明。恭喜各位同学！🎉"
 
   - date: "2026-11-16"
     type: esi
@@ -526,7 +526,7 @@ news_items:
 
           {% if item.members %}
             <p class="news-panel-text">
-              项目成员：{{ item.members | escape }}。恭喜各位同学！🎉
+              项目成员：{{ item.members | escape }}。
             </p>
           {% endif %}
 
