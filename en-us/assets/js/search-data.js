@@ -29,7 +29,7 @@ ninja.data = [{
           },
         },{id: "nav-research-group",
           title: "Research Group",
-          description: "Intelligent Cooperative Systems Laboratory (ICS Lab)",
+          description: "",
           section: "Navigation menu",
           handler: () => {
             window.location.href = "/en-us/research-group/";
