@@ -1,9 +1,9 @@
 ---
 page_id: Publications
 layout: page
-title: "Publications"
+title: publications
 permalink: /Publications/
-description: Main research achievements in wireless communications and sensing
+description: Main research achievements in the fields of wireless communication and sensing
 nav: true
 nav_order: 2
 ---
@@ -20,10 +20,10 @@ nav_order: 2
   line-height: 1.75;
 }
 
-/* Entire page uses Times New Roman */
+/* 英文统一 Times New Roman */
 .publications-page,
 .publications-page * {
-  font-family: "Times New Roman", Times, serif !important;
+  font-family: "Times New Roman", "Songti SC", "SimSun", serif;
 }
 
 
@@ -51,6 +51,7 @@ nav_order: 2
 .publications-title-main {
   margin: 0 0 8px;
 
+  font-family: "Times New Roman", serif;
   font-size: 2rem;
   font-weight: 700;
 }
@@ -122,13 +123,15 @@ nav_order: 2
 .pub-section-title {
   margin: 0;
 
+  font-family: "Times New Roman", serif;
   font-size: 1.58rem;
   font-weight: 700;
 }
 
-.pub-section-description {
+.pub-section-cn {
   margin-left: auto;
 
+  font-family: "Songti SC", "SimSun", serif;
   font-size: 0.93rem;
   color: var(--global-text-color-light);
 }
@@ -164,6 +167,7 @@ nav_order: 2
 
   background: var(--global-card-bg-color);
 
+  font-family: "Times New Roman", "Songti SC", "SimSun", serif;
   font-size: 16.5px;
   font-weight: 400;
 
@@ -187,7 +191,7 @@ nav_order: 2
 
 
 /* =========================================================
-   Automatic Numbering
+   自动编号
    ========================================================= */
 
 .pub-list > li::before {
@@ -202,6 +206,7 @@ nav_order: 2
 
   text-align: center;
 
+  font-family: "Times New Roman", serif;
   font-size: 16px;
   font-weight: 700;
 
@@ -210,7 +215,7 @@ nav_order: 2
 
 
 /* =========================================================
-   Author / Journal / Conference
+   Author / Journal / Info
    ========================================================= */
 
 .pub-list .author-name {
@@ -235,7 +240,7 @@ nav_order: 2
 
 
 /* =========================================================
-   Paper Information
+   Paper status
    ========================================================= */
 
 .pub-list .paper-info {
@@ -249,6 +254,8 @@ nav_order: 2
   border-radius: 6px;
 
   background: rgba(128, 128, 128, 0.09);
+
+  font-family: "Times New Roman", "Songti SC", "SimSun", serif;
 
   font-size: 0.88rem;
   font-weight: 700 !important;
@@ -275,6 +282,7 @@ nav_order: 2
 
   color: var(--global-theme-color) !important;
 
+  font-family: "Times New Roman", serif;
   font-size: 0.88rem;
   font-weight: 700;
 
@@ -292,7 +300,7 @@ nav_order: 2
 
 
 /* =========================================================
-   Footer Note
+   Footer hint
    ========================================================= */
 
 .publications-footer-note {
@@ -318,7 +326,9 @@ nav_order: 2
 
   .publications-header {
     grid-template-columns: 1fr;
+
     gap: 18px;
+
     text-align: left;
   }
 
@@ -334,12 +344,16 @@ nav_order: 2
     align-items: flex-start;
   }
 
-  .pub-section-description {
+  .pub-section-cn {
     display: none;
   }
 
   .pub-list > li {
-    padding: 18px 16px 18px 50px;
+    padding:
+      18px
+      16px
+      18px
+      50px;
 
     font-size: 15.5px;
     line-height: 1.68;
@@ -396,13 +410,12 @@ nav_order: 2
     </h1>
 
     <div class="publications-subtitle">
-      Main research achievements in wireless communications, intelligent metasurfaces,
-      integrated sensing and communication, near-field communications, movable antennas,
-      and AI-enabled wireless networks.
+      主要研究成果涵盖无线通信、智能超表面、通信感知一体化、
+      近场通信、可移动天线及人工智能赋能无线网络等方向。
     </div>
 
     <div class="publications-note">
-      † Co-first author &nbsp;&nbsp; | &nbsp;&nbsp; * Corresponding author
+      † 共同一作 &nbsp;&nbsp; | &nbsp;&nbsp; * 通讯作者
     </div>
 
   </div>
@@ -419,6 +432,7 @@ nav_order: 2
 </div>
 
 
+
 <!-- =========================================================
      Journal Papers
      ========================================================= -->
@@ -433,8 +447,8 @@ nav_order: 2
       Journal Papers
     </h2>
 
-    <div class="pub-section-description">
-      Peer-Reviewed Journal Articles
+    <div class="pub-section-cn">
+      期刊论文
     </div>
 
   </div>
@@ -449,18 +463,11 @@ nav_order: 2
 "Hierarchical sub-array beam training for flexible intelligent metasurface-enabled hybrid near-far-field multiuser communications,"
 <span class="journal-name">IEEE Journal on Selected Areas in Communications</span>,
 2026.
-<span class="paper-info">(JCR Q1, IF = 16.8, Accepted)</span>
+<span class="paper-info">(JCR Q1, IF = 16.8)</span>
+<a href="https://ieeexplore.ieee.org/document/11816103">IEEE</a>
+<a href="https://arxiv.org/abs/2611.28539">ArXiv</a>
 </li>
 
-
-<li>
-<span class="author-name">Qian Zhang</span>,
-<span class="etal">et al.</span>,
-"RIS-aided covert communications with discrete phase control, element control failures, and element activation states,"
-<span class="journal-name">IEEE Transactions on Wireless Communications</span>,
-2026.
-<span class="paper-info">(JCR Q1, IF = 10.3, Under Review)</span>
-</li>
 
 <li>
 <span class="author-name">Qian Zhang</span>,
@@ -468,18 +475,18 @@ nav_order: 2
 "Joint beamforming and antenna position optimization for fluid antenna-aided ISAC systems,"
 <span class="journal-name">China Communications</span>,
 2026.
-<span class="paper-info">(JCR Q1, IF = 3, Accepted)</span>
+<span class="paper-info">(JCR Q1, IF = 3, 接收)</span>
 </li>
 
 <li>
 Xuejun Cheng, Yuhui Jiao, 
 <span class="author-name">Qian Zhang*</span>,
-<span class="etal">et al.</span>,
+Jiancheng An, Maoyuan Wang, Runlai Wang, and Ju Liu*,
 "Cramér-Rao bound minimization for discrete SIM-aided ISAC systems,"
 <span class="journal-name">IEEE Internet of Things Journal</span>,
 2026.
-<span class="paper-info">(JCR Q1, IF = 8.7, Accepted)</span>
-   <a href="https://ieeexplore.ieee.org/document/11775481">Full Paper</a>
+<span class="paper-info">(JCR Q1, IF = 8.7)</span>
+<a href="https://ieeexplore.ieee.org/document/11775481">IEEE</a>
 </li>
 
 <li>
@@ -491,7 +498,8 @@ Deyu Lin,
 <span class="journal-name">IEEE Transactions on Wireless Communications</span>,
 vol. 25, pp. 24587-24602, 2026.
 <span class="paper-info">(JCR Q1, IF = 10.7)</span>
-<a href="https://ieeexplore.ieee.org/document/11723250">Full Paper</a>
+<a href="https://ieeexplore.ieee.org/document/11723250">IEEE</a>
+<a href="https://arxiv.org/abs/2512.19702">ArXiv</a>
 </li>
 
 
@@ -500,9 +508,10 @@ vol. 25, pp. 24587-24602, 2026.
 <span class="etal">et al.</span>,
 "RIS-assisted multiuser NOMA networks with imperfect CSI under transceiver hardware impairments,"
 <span class="journal-name">IEEE Internet of Things Journal</span>,
-2026.
-<span class="paper-info">(JCR Q1, IF = 8.33)</span>
-<a href="https://ieeexplore.ieee.org/document/11720371">Full Paper</a>
+vol. 13, no. 23, pp. 60374-60387, Dec. 2026.
+<span class="paper-info">(JCR Q1, IF = 8.7)</span>
+<a href="https://ieeexplore.ieee.org/document/11720371">IEEE</a>
+<a href="https://arxiv.org/abs/2512.19702">ArXiv</a>
 </li>
 
 
@@ -513,8 +522,10 @@ Zheng Dong,
 "Multi-resolution codebook design and multiuser interference management for discrete XL-RIS-aided near-field MIMO systems,"
 <span class="journal-name">IEEE Transactions on Wireless Communications</span>,
 vol. 25, pp. 2826-2842, 2026.
-<span class="paper-info">(JCR Q1, IF = 10.7, 🏆 ESI Highly Cited Paper)</span>
-<a href="https://doi.org/10.1109/TWC.2025.3599514">Full Paper</a>
+<span class="paper-info">(JCR Q1, IF = 10.7, 🏆 ESI高被引)</span>
+<a href="https://doi.org/10.1109/TWC.2025.3599514">IEEE</a>
+<a href="https://arxiv.org/abs/2508.18582">ArXiv</a>
+
 </li>
 
 
@@ -526,7 +537,7 @@ Ju Liu,
 <span class="journal-name">IEEE Transactions on Wireless Communications</span>,
 vol. 23, no. 10, pp. 15245-15260, Oct. 2024.
 <span class="paper-info">(JCR Q1, IF = 10.7)</span>
-<a href="https://doi.org/10.1109/TWC.2024.3427695">Full Paper</a>
+<a href="https://doi.org/10.1109/TWC.2024.3427695">IEEE</a>
 </li>
 
 
@@ -538,7 +549,8 @@ Ju Liu,
 <span class="journal-name">IEEE Transactions on Wireless Communications</span>,
 vol. 25, pp. 12162-12179, 2026.
 <span class="paper-info">(JCR Q1, IF = 10.7)</span>
-<a href="https://doi.org/10.1109/TWC.2026.3661858">Full Paper</a>
+<a href="https://doi.org/10.1109/TWC.2026.3661858">IEEE</a>
+<a href="https://arxiv.org/abs/2602.02131">ArXiv</a>
 </li>
 
 
@@ -550,7 +562,7 @@ Ju Liu,
 <span class="journal-name">IEEE Transactions on Communications</span>,
 vol. 71, no. 6, pp. 3637-3649, Jun. 2023.
 <span class="paper-info">(JCR Q1, IF = 8.3)</span>
-<a href="https://doi.org/10.1109/TCOMM.2023.3251345">Full Paper</a>
+<a href="https://doi.org/10.1109/TCOMM.2023.3251345">IEEE</a>
 </li>
 
 
@@ -562,7 +574,7 @@ Zhengfeng Du,
 <span class="journal-name">IEEE Transactions on Vehicular Technology</span>,
 vol. 74, no. 12, pp. 19795-19800, Dec. 2025.
 <span class="paper-info">(JCR Q1, IF = 7.1)</span>
-<a href="https://doi.org/10.1109/TVT.2025.3584064">Full Paper</a>
+<a href="https://doi.org/10.1109/TVT.2025.3584064">IEEE</a>
 </li>
 
 
@@ -574,7 +586,8 @@ Yufei Zhao,
 <span class="journal-name">IEEE Transactions on Vehicular Technology</span>,
 2025.
 <span class="paper-info">(JCR Q1, IF = 7.1)</span>
-<a href="https://doi.org/10.1109/TVT.2026.3701078">Full Paper</a>
+<a href="https://doi.org/10.1109/TVT.2026.3701078">IEEE</a>
+<a href="https://arxiv.org/pdf/2601.16455">ArXiv</a>
 </li>
 
 
@@ -585,8 +598,9 @@ Mingjie Shao,
 "An efficient sum-rate maximization algorithm for fluid antenna-assisted ISAC system,"
 <span class="journal-name">IEEE Communications Letters</span>,
 vol. 29, no. 1, pp. 200-204, Jan. 2025.
-<span class="paper-info">(JCR Q2, IF = 4.4, 🏆 ESI Highly Cited Paper, Top 2 Most Popular Papers of the Year)</span>
-<a href="https://doi.org/10.1109/LCOMM.2024.3510334">Full Paper</a>
+<span class="paper-info">(JCR Q2, IF = 4.4, 🏆 ESI高被引, 年度最受欢迎论文TOP2)</span>
+<a href="https://doi.org/10.1109/LCOMM.2024.3510334">IEEE</a>
+<a href="https://arxiv.org/pdf/2405.06516">ArXiv</a>
 </li>
 
 
@@ -598,7 +612,7 @@ Guanghui Luo†,
 <span class="journal-name">IEEE Wireless Communications Letters</span>,
 vol. 14, no. 1, pp. 118-122, Jan. 2025.
 <span class="paper-info">(JCR Q1, IF = 5.5)</span>
-<a href="https://doi.org/10.1109/LWC.2024.3489718">Full Paper</a>
+<a href="https://doi.org/10.1109/LWC.2024.3489718">IEEE</a>
 </li>
 
 
@@ -607,11 +621,12 @@ Xuejun Cheng†,
 <span class="author-name">Qian Zhang</span>†,
 Yunnuo Xu,
 <span class="etal">et al.</span>,
-"Robust beamforming for non-ideal RIS enabled rate-splitting multiple access systems,"
+"Robust beamforming for practical RIS-aided RSMA systems with imperfect SIC under transceiver hardware impairments,"
 <span class="journal-name">IEEE Transactions on Vehicular Technology</span>,
 2025.
-<span class="paper-info">(Co-first Author, Primary Supervisor, JCR Q1, IF = 7.1)</span>
-<a href="https://doi.org/10.1109/TVT.2026.3677351">Full Paper</a>
+<span class="paper-info">(共一, 主要指导人, JCR Q1, IF = 7.1)</span>
+<a href="https://doi.org/10.1109/TVT.2026.3677351">IEEE</a>
+<a href="https://arxiv.org/pdf/2603.18840">ArXiv</a>
 </li>
 
 
@@ -619,11 +634,12 @@ Yunnuo Xu,
 Maoyuan Wang†,
 <span class="author-name">Qian Zhang</span>†,
 <span class="etal">et al.</span>,
-"DRL-Based Antenna Position Optimization for MA-Assisted OTFS System Under Imperfect CSI,"
+"DRL-based antenna position optimization for MA-assisted OTFS system under imperfect CSI,"
 <span class="journal-name">IEEE Communications Letters</span>,
 vol. 30, pp. 1905-1909, 2026.
-<span class="paper-info">(Co-first Author, Primary Supervisor, JCR Q2, IF = 4.4, Top 50 Most Popular Papers)</span>
-<a href="https://doi.org/10.1109/LCOMM.2026.3688633">Full Paper</a>
+<span class="paper-info">(共一, 主要指导人, JCR Q2, IF = 4.4, 最受欢迎论文TOP 50)</span>
+<a href="https://doi.org/10.1109/LCOMM.2026.3688633">IEEE</a>
+<a href="https://arxiv.org/abs/2604.23611">ArXiv</a>
 </li>
 
 
@@ -634,8 +650,9 @@ Yunxiao Li†,
 "Secure transmission for fluid antenna-aided ISAC systems,"
 <span class="journal-name">IEEE Wireless Communications Letters</span>,
 2026.
-<span class="paper-info">(Co-first Author, Primary Supervisor, JCR Q1, IF = 5.5)</span>
-<a href="https://doi.org/10.1109/LWC.2026.3672225">Full Paper</a>
+<span class="paper-info">(共一，主要指导人, JCR Q1, IF = 5.5)</span>
+<a href="https://doi.org/10.1109/LWC.2026.3672225">IEEE</a>
+<a href="https://arxiv.org/pdf/2602.23241v1">ArXiv</a>
 </li>
 
 
@@ -643,11 +660,12 @@ Yunxiao Li†,
 Yuhui Jiao†,
 <span class="author-name">Qian Zhang</span>†,
 <span class="etal">et al.</span>,
-"Joint Power Allocation and Phase-Shift Design for Beyond-Diagonal Stacked Intelligent Metasurfaces-Aided ISAC Systems,"
+"Joint power allocation and phase-shift design for beyond-diagonal stacked intelligent metasurfaces-aided ISAC systems,"
 <span class="journal-name">IEEE Wireless Communications Letters</span>,
 2026.
-<span class="paper-info">(Co-first Author, Primary Supervisor, JCR Q1, IF = 5.5)</span>
-<a href="https://ieeexplore.ieee.org/document/11664122">Full Paper</a>
+<span class="paper-info">(共一, 主要指导人, JCR Q1, IF = 5.5)</span>
+<a href="https://ieeexplore.ieee.org/document/11664122">IEEE</a>
+<a href="https://arxiv.org/pdf/2608.18713">ArXiv</a>
 </li>
 
 
@@ -655,11 +673,12 @@ Yuhui Jiao†,
 Xuejun Cheng,
 <span class="author-name">Qian Zhang</span>,
 <span class="etal">et al.</span>,
-"Joint Beamforming and Phase Shifts Design for RIS-Enabled RSMA-ISAC Systems,"
+"Joint beamforming and phase shifts eesign for RIS-enabled RSMA-ISAC systems,"
 <span class="journal-name">IEEE Wireless Communications Letters</span>,
 2026.
-<span class="paper-info">(Primary Supervisor, JCR Q1, IF = 5.5)</span>
-<a href="https://doi.org/10.1109/LWC.2026.3725182">Full Paper</a>
+<span class="paper-info">(主要指导人, JCR Q1, IF = 5.5)</span>
+<a href="https://doi.org/10.1109/LWC.2026.3725182">IEEE</a>
+<a href="https://arxiv.org/abs/2608.18458">ArXiv</a>
 </li>
 
 
@@ -668,10 +687,11 @@ Maoyuan Wang,
 <span class="author-name">Qian Zhang</span>,
 Jiancheng An,
 <span class="etal">et al.</span>,
-"DRL-Based Joint Beamforming and Surface Shape Optimization for Flexible Intelligent Metasurface-Aided ISAC Systems,"
+"DRL-based joint beamforming and surface shape optimization for flexible intelligent metasurface-aided ISAC systems,"
 <span class="journal-name">IEEE Wireless Communications Letters</span>.
-<span class="paper-info">(Primary Supervisor, JCR Q1, IF = 5.5)</span>
-<a href="https://doi.org/10.1109/LWC.2026.3709756">Full Paper</a>
+<span class="paper-info">(主要指导人, JCR Q1, IF = 5.5)</span>
+<a href="https://doi.org/10.1109/LWC.2026.3709756">IEEE</a>
+<a href="https://arxiv.org/abs/2607.00951">ArXiv</a>
 </li>
 
 
@@ -684,7 +704,7 @@ Ju Liu,
 <span class="journal-name">IEEE Communications Letters</span>,
 vol. 28, no. 6, pp. 1432-1436, Jun. 2024.
 <span class="paper-info">(JCR Q2, IF = 4.4)</span>
-<a href="https://doi.org/10.1109/LCOMM.2024.3387095">Full Paper</a>
+<a href="https://doi.org/10.1109/LCOMM.2024.3387095">IEEE</a>
 </li>
 
 
@@ -693,11 +713,11 @@ Ziyu Li,
 Lina Zheng,
 <span class="author-name">Qian Zhang</span>,
 <span class="etal">et al.</span>,
-"GNSS Jamming Attacks Recognition Based on Dual GCN With Adaptive Weight Learning,"
+"GNSS jamming attacks recognition based on dual GCN with adaptive weight learning,"
 <span class="journal-name">IEEE Sensors Journal</span>,
 vol. 25, no. 13, pp. 26152-26168, 1 Jul., 2025.
 <span class="paper-info">(JCR Q1, IF = 4.5)</span>
-<a href="https://doi.org/10.1109/JSEN.2025.3571189">Full Paper</a>
+<a href="https://doi.org/10.1109/JSEN.2025.3571189">IEEE</a>
 </li>
 
 
@@ -711,7 +731,7 @@ Hui Wang,
 <span class="journal-name">IEEE Transaction on Instrumentation and Measurement</span>,
 2025.
 <span class="paper-info">(JCR Q1, IF = 5.9)</span>
-<a href="https://doi.org/10.1109/TIM.2025.3644543">Full Paper</a>
+<a href="https://doi.org/10.1109/TIM.2025.3644543">IEEE</a>
 </li>
 
 
@@ -725,7 +745,7 @@ Hong Niu,
 <span class="journal-name">IEEE Network</span>,
 2025.
 <span class="paper-info">(JCR Q1, IF = 6.3)</span>
-<a href="https://doi.org/10.1109/MNET.2026.3685501">Full Paper</a>
+<a href="https://doi.org/10.1109/MNET.2026.3685501">IEEE</a>
 </li>
 
 
@@ -740,20 +760,10 @@ Haoyang Shi,
 </li>
 
 
-<li>
-Xuejun Cheng,
-<span class="author-name">Qian Zhang</span>,
-<span class="etal">et al.</span>,
-"Crem'er-Rao bound minimization for discrete SIM-aided ISAC systems,"
-<span class="journal-name">IEEE Internet of Things Journal</span>,
-2026.
-<span class="paper-info">(Primary Supervisor, JCR Q1, IF = 8.33, Major Revision)</span>
-</li>
-
-
 </ol>
 
 </section>
+
 
 
 <!-- =========================================================
@@ -770,8 +780,8 @@ Xuejun Cheng,
       Conference Papers
     </h2>
 
-    <div class="pub-section-description">
-      Conference Proceedings
+    <div class="pub-section-cn">
+      会议论文
     </div>
 
   </div>
@@ -784,11 +794,11 @@ Xuejun Cheng,
 <span class="author-name">Qian Zhang</span>,
 Mingjie Shao, Qiang Li, and Ju Liu,
 "An efficient algorithm for multiuser sum-rate maximization of large-scale active RIS-aided MIMO system,"
-2024 IEEE International Conference on Acoustics, Speech and Signal Processing
-(<span class="conference-name">ICASSP 2024</span>),
-Seoul, Republic of Korea, 2024, pp. 9036-9040.
-<span class="paper-info">(EI, CCF B, IEEE SPS Flagship Conference)</span>
-<a href="https://ieeexplore.ieee.org/document/10446199">Full Paper</a>
+ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing
+(<span class="conference-name">ICASSP</span>),
+Seoul, Korea, Republic of, 2024, pp. 9036-9040.
+<span class="paper-info">(EI, CCF B, IEEE SPS旗舰会议)</span>
+<a href="https://ieeexplore.ieee.org/document/10446199">IEEE</a>
 </li>
 
 
@@ -799,9 +809,9 @@ Guanghui Luo,
 "RIS-aided MU-NOMA systems with imperfect CSI and generalized hardware impairments,"
 2024 IEEE 99th Vehicular Technology Conference
 (<span class="conference-name">VTC2024-Spring</span>),
-Singapore, 2024, pp. 1-6.
-<span class="paper-info">(EI, IEEE VTS Flagship Conference)</span>
-<a href="https://ieeexplore.ieee.org/abstract/document/10683637">Full Paper</a>
+Singapore, Singapore, 2024, pp. 1-6.
+<span class="paper-info">(EI, IEEE VTS旗舰会议)</span>
+<a href="https://ieeexplore.ieee.org/abstract/document/10683637">IEEE</a>
 </li>
 
 
@@ -810,10 +820,10 @@ Yuhui Jiao†,
 <span class="author-name">Qian Zhang</span>†,
 <span class="etal">et al.</span>,
 "Efficient beamforming for discrete SIM-aided multiuser systems under statistical CSI,"
-IEEE Wireless Communications and Networking Conference
-(<span class="conference-name">WCNC 2026</span>).
-<span class="paper-info">(Co-first Author, Primary Supervisor, IEEE Communications Society Flagship Conference)</span>
-<a href="https://ieeexplore.ieee.org/document/11555646?denied=">Full Paper</a>
+<span class="conference-name">WCNC2026</span> -
+IEEE Wireless Communications and Networking Conference (WCNC).
+<span class="paper-info">(共一，主要指导人, IEEE通信协会旗舰会议)</span>
+<a href="https://ieeexplore.ieee.org/document/11555646?denied=">IEEE</a>
 </li>
 
 
@@ -822,10 +832,10 @@ Xuejun Cheng†,
 <span class="author-name">Qian Zhang</span>†,
 <span class="etal">et al.</span>,
 "Joint precoding and phase shift optimization for beyond-diagonal RIS-aided ISAC system,"
-IEEE International Conference on Communications
-(<span class="conference-name">ICC 2026</span>).
-<span class="paper-info">(Co-first Author, Primary Supervisor, IEEE Communications Society Flagship Conference)</span>
-<a href="https://ieeexplore.ieee.org/abstract/document/11586512">Full Paper</a>
+<span class="conference-name">ICC2026</span> -
+IEEE International Conference on Communications (ICC).
+<span class="paper-info">(共一, 主要指导人, IEEE通信协会旗舰会议)</span>
+<a href="https://ieeexplore.ieee.org/abstract/document/11586512">IEEE</a>
 </li>
 
 
@@ -837,8 +847,8 @@ Xuejun Cheng,
 2025 IEEE/CIC International Conference on Communications in China
 (<span class="conference-name">ICCC</span>),
 Shanghai, China, 2025, pp. 1-6.
-<span class="paper-info">(Primary Supervisor)</span>
-<a href="https://ieeexplore.ieee.org/document/11148732">Full Paper</a>
+<span class="paper-info">(主要指导人)</span>
+<a href="https://ieeexplore.ieee.org/document/11148732">IEEE</a>
 </li>
 
 
@@ -851,8 +861,8 @@ Guanghui Luo,
 2024 IEEE/CIC International Conference on Communications in China
 (<span class="conference-name">ICCC Workshops</span>),
 Hangzhou, China, 2024, pp. 401-406.
-<span class="paper-info">(Primary Supervisor)</span>
-<a href="https://ieeexplore.ieee.org/document/10693724">Full Paper</a>
+<span class="paper-info">(主要指导人)</span>
+<a href="https://ieeexplore.ieee.org/document/10693724">IEEE</a>
 </li>
 
 
@@ -863,7 +873,7 @@ Zhiying Peng, Ju Liu, Zheng Dong, Zhichao Gao, and
 2022 3rd Information Communication Technologies Conference
 (<span class="conference-name">ICTC</span>),
 Nanjing, China, 2022.
-<a href="https://ieeexplore.ieee.org/document/9778638">Full Paper</a>
+<a href="https://ieeexplore.ieee.org/document/9778638">IEEE</a>
 </li>
 
 
@@ -875,7 +885,7 @@ Xiangcheng Wang, Ju Liu, Zheng Dong, Ziyu Li,
 2023 IEEE/CIC International Conference on Communications in China
 (<span class="conference-name">ICCC</span>),
 Dalian, China, 2023, pp. 1-6.
-<a href="https://ieeexplore.ieee.org/document/10233623">Full Paper</a>
+<a href="https://ieeexplore.ieee.org/document/10233623">IEEE</a>
 </li>
 
 
@@ -883,7 +893,7 @@ Dalian, China, 2023, pp. 1-6.
 Liangcheng Qiu, Yao Ge, Yisheng Chen,
 <span class="author-name">Qian Zhang</span>,
 <span class="etal">et al.</span>,
-"AFDM-based grant-free random access with structured sparse Bayesian learning receiver,"
+"AFDM-based grant-free random access with structured sparse bayesian learning receiver,"
 2026 IEEE Globecom Workshops
 (<span class="conference-name">GC Wkshps</span>).
 </li>
@@ -894,17 +904,17 @@ Liangcheng Qiu, Yao Ge, Yisheng Chen,
 </section>
 
 
+
 <!-- =========================================================
      Footer
      ========================================================= -->
 
 <div class="publications-footer-note">
 
-  The publication list is continuously updated.
-  Full texts can be accessed through the
+  论文列表持续更新。论文全文可通过
   <strong>Full Paper</strong>
-  links to IEEE Xplore or the corresponding DOI pages.
-  † denotes co-first authorship, and * denotes corresponding authorship.
+  链接访问 IEEE Xplore 或 DOI 页面。
+  † 表示共同第一作者，* 表示通讯作者。
 
 </div>
 
