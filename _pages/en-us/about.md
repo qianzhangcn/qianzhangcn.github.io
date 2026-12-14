@@ -545,7 +545,7 @@ html[data-theme="dark"] .profile-page {
     </div>
 
     <div class="profile-info-row">
-      <span class="profile-info-label">Alma mater:</span>
+      <span class="profile-info-label">Education:</span>
       <span>Shandong University</span>
     </div>
 
