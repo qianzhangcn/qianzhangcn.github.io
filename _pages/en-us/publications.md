@@ -457,7 +457,7 @@ nav_order: 2
 <span class="etal">et al.</span>,
 "Hierarchical sub-array beam training for flexible intelligent metasurface-enabled hybrid near-far-field multiuser communications,"
 <span class="journal-name">IEEE Journal on Selected Areas in Communications</span>,
-2026.
+vol. 44, pp. 7097-7114, 2026.
 <span class="paper-info">(JCR Q1, IF = 16.8)</span>
 <a href="https://ieeexplore.ieee.org/document/11816103">IEEE</a>
 <a href="https://arxiv.org/abs/2611.28539">ArXiv</a>
@@ -470,7 +470,7 @@ nav_order: 2
 "Joint beamforming and antenna position optimization for fluid antenna-aided ISAC systems,"
 <span class="journal-name">China Communications</span>,
 2026.
-<span class="paper-info">(JCR Q1, IF = 3, 接收)</span>
+<span class="paper-info">(JCR Q1, IF = 3, accepted)</span>
 </li>
 
 <li>
@@ -479,7 +479,7 @@ Xuejun Cheng, Yuhui Jiao,
 Jiancheng An, Maoyuan Wang, Runlai Wang, and Ju Liu*,
 "Cramér-Rao bound minimization for discrete SIM-aided ISAC systems,"
 <span class="journal-name">IEEE Internet of Things Journal</span>,
-2026.
+vol. 13, no. 24, pp. 68387-68390, Dec. 2026.
 <span class="paper-info">(JCR Q1, IF = 8.7)</span>
 <a href="https://ieeexplore.ieee.org/document/11775481">IEEE</a>
 </li>
