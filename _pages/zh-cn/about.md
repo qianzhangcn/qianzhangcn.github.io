@@ -1001,7 +1001,7 @@ html[data-theme="dark"] .profile-page {
   <div class="coop-box profile-text profile-hover-card">
 
     <p>
-      长期与新加坡南洋理工大学、山东大学、电子科技大学、
+      长期与新加坡国立大学、南洋理工大学、山东大学、电子科技大学、
       西北工业大学、南京理工大学等国内外知名高校保持科研合作。
     </p>
 
