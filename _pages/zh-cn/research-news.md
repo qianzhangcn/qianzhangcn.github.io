@@ -7,6 +7,14 @@ nav: false
 
 # paper：论文录用；project：项目获批；esi：ESI 高被引论文
 news_items:
+  - date: "2026-12-22"
+    type: project
+    title: "基于人机协同的高校计算机类课程工程实践能力培养研究"
+    venue: "河北省高等教育学会“十五五”规划重点课题 - 合作参与（第三位）"
+    intro: ""
+    members: "袁晓铭、丁红卫、张迁、曾广杰、王和兴"
+
+
   - date: "2026-11-20"
     type: paper
     title: "Hierarchical sub-array beam training for flexible intelligent metasurface-enabled hybrid near-far-field multiuser communications"
@@ -51,9 +59,9 @@ news_items:
   - date: "2026-11-05"
     type: project
     title: "生成式人工智能赋能高校计算机类课程实践教学改革研究"
-    venue: "河北省教育科学“十五五”规划2026年度拟立项课题 - 合作参与（第三位）"
+    venue: "河北省教育科学“十五五”规划课题 - 合作参与（第四位）"
     intro: ""
-    members: "袁晓铭、丁红卫、张迁、曾广杰、王和兴"
+    members: "袁晓铭、曾广杰、丁红卫、张迁、王和兴"
 
   - date: "2026-10-03"
     type: paper
