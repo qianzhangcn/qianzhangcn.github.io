@@ -912,8 +912,8 @@ Liangcheng Qiu, Yao Ge, Yisheng Chen,
 <div class="publications-footer-note">
 
   论文列表持续更新。论文全文可通过
-  <strong>Full Paper</strong>
-  链接访问 IEEE Xplore 或 DOI 页面。
+  <strong>IEEE</strong>或<strong>ArXiv</strong>
+  链接访问 IEEE Xplore 或 ArXiv 页面。
   † 表示共同第一作者，* 表示通讯作者。
 
 </div>
