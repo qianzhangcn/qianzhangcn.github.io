@@ -1809,6 +1809,72 @@ nav_order: 3
     <div class="ics-member-card ics-hover-card">
 
       <img
+        src="{{ '/assets/img/group/Zitong_Cheng.png' | relative_url }}"
+        class="ics-member-photo"
+        alt="Zitong Cheng"
+        loading="lazy"
+        decoding="async">
+
+      <div class="ics-member-info">
+
+        <div class="ics-member-name">
+          Zitong Cheng
+        </div>
+
+        <div class="ics-member-role">
+          Undergraduate
+        </div>
+
+        <div class="ics-member-status">
+          2024 Cohort · Enrolled
+        </div>
+
+        <div class="ics-member-status">
+          Northeastern University · Electronic Information Engineering
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ==================== 本科生 8 ==================== -->
+
+    <div class="ics-member-card ics-hover-card">
+
+      <img
+        src="{{ '/assets/img/group/Lujia_Li.png' | relative_url }}"
+        class="ics-member-photo"
+        alt="Lujia Li"
+        loading="lazy"
+        decoding="async">
+
+      <div class="ics-member-info">
+
+        <div class="ics-member-name">
+          Lujia Li
+        </div>
+
+        <div class="ics-member-role">
+          Undergraduate
+        </div>
+
+        <div class="ics-member-status">
+          2025 Cohort · Enrolled
+        </div>
+
+        <div class="ics-member-status">
+          Northeastern University · Communication Engineering
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ==================== 本科生 9 ==================== -->
+
+    <div class="ics-member-card ics-hover-card">
+
+      <img
         src="{{ '/assets/img/group/Xinyi_Zhou.jpg' | relative_url }}"
         class="ics-member-photo"
         alt="Xinyi Zhou"
@@ -1837,7 +1903,7 @@ nav_order: 3
 
     </div>
 
-    <!-- ==================== 本科生 8 ==================== -->
+    <!-- ==================== 本科生 10 ==================== -->
 
     <div class="ics-member-card ics-hover-card">
 
