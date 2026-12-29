@@ -1819,7 +1819,7 @@ nav_order: 3
         </div>
 
         <div class="ics-member-status">
-          山东大学 · 通信工程
+          东北大学 · 数学
         </div>
 
       </div>
