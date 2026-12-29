@@ -1800,14 +1800,14 @@ nav_order: 3
       <img
         src="{{ '/assets/img/group/Lujia_Li.png' | relative_url }}"
         class="ics-member-photo"
-        alt="周欣意"
+        alt="李璐佳"
         loading="lazy"
         decoding="async">
 
       <div class="ics-member-info">
 
         <div class="ics-member-name">
-          周欣意
+          李璐佳
         </div>
 
         <div class="ics-member-role">
@@ -1826,7 +1826,7 @@ nav_order: 3
 
     </div>
 
-    <!-- ==================== 本科生 8 ==================== -->
+    <!-- ==================== 本科生 9 ==================== -->
 
     <div class="ics-member-card ics-hover-card">
 
@@ -1859,7 +1859,7 @@ nav_order: 3
 
     </div>
 
-    <!-- ==================== 本科生 9 ==================== -->
+    <!-- ==================== 本科生 10 ==================== -->
 
     <div class="ics-member-card ics-hover-card">
 
