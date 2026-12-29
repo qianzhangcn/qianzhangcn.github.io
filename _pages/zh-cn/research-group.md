@@ -1798,7 +1798,7 @@ nav_order: 3
     <div class="ics-member-card ics-hover-card">
 
       <img
-        src="{{ '/assets/img/group/Xinyi_Zhou.jpg' | relative_url }}"
+        src="{{ '/assets/img/group/Lujia_Li.png' | relative_url }}"
         class="ics-member-photo"
         alt="周欣意"
         loading="lazy"
