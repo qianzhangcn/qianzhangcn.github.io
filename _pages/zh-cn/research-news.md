@@ -7,6 +7,13 @@ nav: false
 
 # paper：论文录用；project：项目获批；esi：ESI 高被引论文
 news_items:
+  - date: "2027-01-01"
+    type: paper
+    title: "Sum Rate Maximization for Practical RIS-Enhanced Rate-Splitting Multiple Access Systems"
+    venue: "IEEE Internet of Things Journal - 通讯作者"
+    intro: "该论文针对实际可重构智能超表面（RIS）中幅度与相位耦合引起的性能损失问题，研究了RIS辅助速率分拆多址接入（RSMA）系统的多用户和速率最大化问题。通过引入变量分裂技术，提出了一种交替优化算法，联合优化基站发射波束和RIS反射系数，能够适用于任意幅相耦合关系以及连续和离散相移场景。仿真结果表明，所提方法相比理想RIS模型设计方案和传统1-bit量化方案，系统和速率分别提升超过190%和50%，并显著优于NOMA和OMA方案。"
+    arxiv: "https://arxiv.org/abs/2610.14765"
+
   - date: "2026-12-22"
     type: project
     title: "基于人机协同的高校计算机类课程工程实践能力培养研究"
@@ -18,7 +25,7 @@ news_items:
   - date: "2026-11-20"
     type: paper
     title: "Hierarchical sub-array beam training for flexible intelligent metasurface-enabled hybrid near-far-field multiuser communications"
-    venue: "IEEE Journal on Selected Areas in Communications"
+    venue: "IEEE Journal on Selected Areas in Communications - 第一作者"
     intro: "在混合近远场多用户通信中，近场用户需要波束聚焦，远场用户则主要依赖波束指向。本工作面向柔性智能超表面辅助的通信系统，提出分层子阵列波束训练方法，结合阵列几何相位补偿、滑动采样与近远场自适应切换，为处于不同传播区域的用户搜索合适的波束。"
     ieee: "https://ieeexplore.ieee.org/document/11816103"
     arxiv: "https://arxiv.org/abs/2611.28539"
@@ -35,7 +42,7 @@ news_items:
     title: "Multi-Resolution Codebook Design and Multiuser Interference Management for Discrete XL-RIS-Aided Near-Field MIMO Systems"
     venue: "ESI 全球前 1% 高被引论文"
     times: 3
-    journal: "IEEE Transactions on Wireless Communications"
+    journal: "IEEE Transactions on Wireless Communications - 第一作者"
     intro: "本工作研究离散超大规模可重构智能表面辅助的近场多用户 MIMO 通信。论文围绕两个相关问题展开：如何利用多分辨率码本在近场空间中搜索合适的波束，以及如何在多个用户同时通信时管理用户间干扰。"
     ieee: "https://ieeexplore.ieee.org/abstract/document/11139112"
     arxiv: "https://arxiv.org/abs/2508.18582"
@@ -45,7 +52,7 @@ news_items:
     title: "An Efficient Sum-Rate Maximization Algorithm for Fluid Antenna-Assisted ISAC System"
     venue: "ESI 全球前 1% 高被引论文"
     times: 4
-    journal: "IEEE Communications Letters"
+    journal: "IEEE Communications Letters - 第一作者"
     intro: "本工作研究流体天线辅助通感一体化系统中的通信和速率最大化问题。论文利用流体天线位置可调的特点，设计高效的优化算法，在兼顾感知需求的同时提升通信和速率。"
     ieee: "https://ieeexplore.ieee.org/abstract/document/10772590"
     arxiv: "https://arxiv.org/abs/2405.06516"
@@ -53,7 +60,7 @@ news_items:
   - date: "2026-11-10"
     type: paper
     title: "Joint beamforming and antenna position optimization for fluid antenna-aided ISAC systems"
-    venue: "China Communications"
+    venue: "China Communications - 第一作者"
     intro: "流体天线的位置变化会改变无线信道的空间响应，进而影响波束成形的效果。本工作研究流体天线辅助通感一体化系统中的波束成形与天线位置联合优化，探索如何利用天线位置这一空间自由度协调通信与感知需求。"
 
   - date: "2026-11-05"
@@ -66,7 +73,7 @@ news_items:
   - date: "2026-10-03"
     type: paper
     title: "Enhanced information security via wave-field selectivity and structured wavefront manipulation"
-    venue: "IEEE Transactions on Wireless Communications"
+    venue: "IEEE Transactions on Wireless Communications - 通讯作者"
     intro: "本工作从无线电波的空间分布出发，研究波场选择性与结构化波前调控在安全传输中的作用。论文关注如何通过波前设计改变不同空间位置的信号接收条件，进而增强无线信息传输的安全性。"
     ieee: "https://ieeexplore.ieee.org/abstract/document/11723250"
     arxiv: "https://arxiv.org/abs/2512.19702"
@@ -74,7 +81,7 @@ news_items:
   - date: "2026-09-28"
     type: paper
     title: "RIS-assisted multiuser NOMA networks with imperfect CSI under transceiver hardware impairments"
-    venue: "IEEE Internet of Things Journal"
+    venue: "IEEE Internet of Things Journal - 第一作者"
     intro: "在实际无线网络中，信道状态信息的估计误差与收发机硬件损伤可能同时存在。本工作面向可重构智能表面辅助的多用户非正交多址接入网络，研究上述两类非理想因素共同作用下的多用户通信问题。"
     ieee: "https://ieeexplore.ieee.org/document/11720371"
     arxiv: "https://arxiv.org/abs/2609.34129"
@@ -82,7 +89,7 @@ news_items:
   - date: "2026-09-23"
     type: esi
     title: "Multi-Resolution Codebook Design and Multiuser Interference Management for Discrete XL-RIS-Aided Near-Field MIMO Systems"
-    venue: "ESI 全球前 1% 高被引论文"
+    venue: "ESI 全球前 1% 高被引论文 - 第一作者"
     times: 2
     journal: "IEEE Transactions on Wireless Communications"
     intro: "本工作研究离散超大规模可重构智能表面辅助的近场多用户 MIMO 通信，围绕近场波束搜索与多用户干扰管理展开。"
@@ -92,7 +99,7 @@ news_items:
   - date: "2026-09-23"
     type: esi
     title: "An Efficient Sum-Rate Maximization Algorithm for Fluid Antenna-Assisted ISAC System"
-    venue: "ESI 全球前 1% 高被引论文"
+    venue: "ESI 全球前 1% 高被引论文 - 第一作者"
     times: 3
     journal: "IEEE Communications Letters"
     intro: "本工作研究流体天线辅助通感一体化系统中的和速率最大化，利用天线位置可调的特点，设计兼顾通信速率与感知需求的优化算法。"
